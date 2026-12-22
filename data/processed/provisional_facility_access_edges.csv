@@ -1,0 +1,11 @@
+edge_id,facility_id,facility_name,segment_id,length_ft,edge_type,access_status
+ACCESS_1,1,Gaylord White OAC,9005748,20.99,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_2,2,CBN Leonard Covello (ISC) Senior Program OAC,0068373,21.07,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_3,3,Lehman Village Senior Program (Social Club) OAC,9000112,20.9,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_4,4,Carver OAC,9005031,20.98,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_5,5,Jefferson OAC,9006139,20.87,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_6,6,Corsi OAC,9000200,20.6,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_10,10,Casabe Senior Houses aka East Harlem OAC,0069172,20.99,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_12,12,Wagner Satellite OAC,9001057,21.02,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_14,14,125th St Library,0069288,20.61,FACILITY_ACCESS,UNVERIFIED proximity connector
+ACCESS_16,16,Central Harlem SC Ctr Beatrice Lewis,0069198,20.97,FACILITY_ACCESS,UNVERIFIED proximity connector

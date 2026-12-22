@@ -1,0 +1,5 @@
+SegmentID,Street,Community_District,Length_ft,Pedestrian_Class,NonPed,NodeLevel_From,NodeLevel_To,Connectivity_Finding,Network_Decision
+0306127,HELL GATE BRIDGE,111,388.8,Yes,,U,U,Isolated outer endpoint 0042227,Retain and flag for access review
+0306128,HELL GATE BRIDGE,111,426.1,Yes,,U,U,Connects to 0306127 at node 9049420,Retain and flag for access review
+0251893,HELL GATE BRIDGE,401,69.7,Yes,D,U,U,Meets Shore Boulevard at node 0042279,Exclude from CD11 network
+0068799,SHORE BOULEVARD,401,1593.6,Street,W,M,M,2D endpoint matches 0251893 but node levels differ,Exclude from CD11 network

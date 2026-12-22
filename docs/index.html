@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>East Harlem Cooling Center SDSS</title>
+
+<link rel="stylesheet"
+ href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<style>
+:root {
+  --navy: #17324d;
+  --blue: #327da8;
+  --orange: #d97745;
+  --light: #f3f6f8;
+  --border: #dce3e8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #243442;
+  background: var(--light);
+}
+header {
+  background: var(--navy);
+  color: white;
+  padding: 28px 5%;
+}
+header h1 { margin: 0 0 8px; font-size: 27px; }
+header p { margin: 0; line-height: 1.5; color: #e1eaf0; }
+main { max-width: 1400px; margin: auto; padding: 22px; }
+.panel {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+h2 { margin: 0 0 14px; color: var(--navy); font-size: 20px; }
+h3 { color: var(--navy); }
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+.control label { display: flex; justify-content: space-between; font-weight: bold; }
+input[type=range] { width: 100%; margin: 17px 0; accent-color: var(--blue); }
+.presets { display: flex; gap: 9px; flex-wrap: wrap; margin-top: 14px; }
+button {
+  border: 1px solid var(--blue);
+  border-radius: 5px;
+  background: white;
+  color: var(--navy);
+  padding: 9px 13px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover { background: #eaf3f8; }
+button.primary { background: var(--navy); color: white; }
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.metric {
+  background: #f4f7f9;
+  padding: 15px;
+  border-radius: 7px;
+}
+.metric strong { display: block; font-size: 25px; color: var(--navy); }
+.metric span { font-size: 13px; color: #596a77; }
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(300px, 1fr);
+  gap: 18px;
+}
+#map { height: 510px; border-radius: 7px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 9px 7px; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: #f1f5f7; color: var(--navy); position: sticky; top: 0; }
+.table-wrap { max-height: 510px; overflow: auto; }
+.rank { font-weight: bold; }
+.note { font-size: 13px; line-height: 1.55; color: #52616c; }
+.legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12px; margin-top: 12px; }
+.swatch { display: inline-block; width: 13px; height: 13px; margin-right: 4px; }
+.status { color: #52616c; font-size: 13px; }
+footer { text-align: center; padding: 25px; color: #61717d; font-size: 12px; }
+@media(max-width: 800px) {
+  .content-grid, .controls { grid-template-columns: 1fr; }
+  .metrics { grid-template-columns: 1fr; }
+  #map { height: 400px; }
+  main { padding: 12px; }
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>East Harlem Cooling Center</h1>
+  <p>Spatial Decision Support System (SDSS)</p>
+  <p>Explore how different priorities for heat vulnerability and cooling-center access affect neighborhood rankings.</p>
+</header>
+
+<main>
+<section class="panel">
+  <h2>1. Adjust decision criteria</h2>
+  <p class="note">Change the relative importance of heat vulnerability and the existing cooling-center access gap. The weights always total 100%.</p>
+
+  <div class="controls">
+    <div class="control">
+      <label for="heatWeight">
+        <span>Heat vulnerability</span>
+        <span id="heatValue">60%</span>
+      </label>
+      <input id="heatWeight" type="range" min="0" max="100" value="60">
+    </div>
+    <div class="control">
+      <label for="accessWeight">
+        <span>Cooling-center access gap</span>
+        <span id="accessValue">40%</span>
+      </label>
+      <input id="accessWeight" type="range" min="0" max="100" value="40">
+    </div>
+  </div>
+
+  <div class="presets">
+    <button data-heat="60">Balanced baseline (60/40)</button>
+    <button data-heat="30">Access-focused (30/70)</button>
+    <button data-heat="80">Heat-focused (80/20)</button>
+    <button class="primary" id="downloadCsv">Download rankings (CSV)</button>
+  </div>
+  <p class="status" id="scenarioStatus">Loading spatial data...</p>
+</section>
+
+<section class="panel">
+  <h2>2. Decision results</h2>
+  <div class="metrics">
+    <div class="metric">
+      <strong id="tractCount">—</strong>
+      <span>Tracts evaluated</span>
+    </div>
+    <div class="metric">
+      <strong id="topTract">—</strong>
+      <span>Highest-priority tract</span>
+    </div>
+    <div class="metric">
+      <strong id="topScore">—</strong>
+      <span>Highest priority score</span>
+    </div>
+  </div>
+</section>
+
+<div class="content-grid">
+  <section class="panel">
+    <h2>3. Priority map</h2>
+    <div id="map"></div>
+    <div class="legend">
+      <span><i class="swatch" style="background:#a50026"></i>Very high</span>
+      <span><i class="swatch" style="background:#f46d43"></i>High</span>
+      <span><i class="swatch" style="background:#fee08b"></i>Moderate</span>
+      <span><i class="swatch" style="background:#66bd63"></i>Lower</span>
+      <span><i class="swatch" style="background:#b8bec4"></i>No HVI data</span>
+    </div>
+    <p class="note">Select a census tract to view its criteria and recalculated score.</p>
+  </section>
+
+  <section class="panel">
+    <h2>4. Priority rankings</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Tract</th>
+            <th>Heat</th>
+            <th>Access</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody id="rankingBody">
+          <tr><td colspan="5">Loading...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<section class="panel">
+  <h2>5. Methodology and limitations</h2>
+  <p class="note">
+    This prototype uses a Weighted Linear Combination (WLC):
+    <strong>Priority Score = (Heat Weight × Normalized HVI) + (Access Weight × Access Gap)</strong>.
+    The weights are adjustable and must total 1. The HVI criterion is normalized within the study area.
+  </p>
+  <p class="note">
+    The access-gap indicator is a binary, tract-centroid-based screen using a quarter-mile Euclidean buffer around inventoried cooling centers. It is not a pedestrian-network travel-time analysis. The cooling-center inventory does not guarantee that a facility is currently open or accessible to everyone.
+  </p>
+  <p class="note">
+    Results identify areas for further investigation, not confirmed facility sites or available properties. Scenario weights are illustrative and are not the result of formal stakeholder interviews. One tract has missing HVI data and is excluded from scoring rather than assigned zero.
+  </p>
+</section>
+</main>
+
+<footer>
+  East Harlem Cooling Center SDSS · Spatial decision support prototype
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const DATA_URL = "data/east_harlem_sdss_inputs.geojson";
+
+let features = [];
+let geoLayer = null;
+let currentResults = [];
+
+const map = L.map("map");
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  attribution: "&copy; OpenStreetMap contributors",
+  maxZoom: 19
+}).addTo(map);
+
+const heatSlider = document.getElementById("heatWeight");
+const accessSlider = document.getElementById("accessWeight");
+
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;",
+    '"':"&quot;", "'":"&#39;"
+  })[c]);
+}
+
+function colorFor(score) {
+  if (score === null) return "#b8bec4";
+  if (score >= 0.8) return "#a50026";
+  if (score >= 0.6) return "#f46d43";
+  if (score >= 0.4) return "#fee08b";
+  return "#66bd63";
+}
+
+function calculate() {
+  const heatWeight = Number(heatSlider.value) / 100;
+  const accessWeight = Number(accessSlider.value) / 100;
+
+  document.getElementById("heatValue").textContent =
+    `${heatSlider.value}%`;
+  document.getElementById("accessValue").textContent =
+    `${100 - Number(heatSlider.value)}%`;
+
+  accessSlider.value = 100 - Number(heatSlider.value);
+
+  currentResults = features.map(feature => {
+    const p = feature.properties;
+    const hvi = p.HVI_01 === null || p.HVI_01 === undefined
+      || p.HVI_01 === "" ? null : Number(p.HVI_01);
+    const access = Number(p.no_center_025);
+
+    const score = hvi === null || !Number.isFinite(hvi)
+      ? null
+      : heatWeight * hvi + (1 - heatWeight) * access;
+
+    return {
+      feature,
+      tract: p.CTLabel,
+      geoid: p.GEOID,
+      hvi,
+      access,
+      score
+    };
+  });
+
+  currentResults.sort((a, b) => {
+    if (a.score === null) return 1;
+    if (b.score === null) return -1;
+    return b.score - a.score;
+  });
+
+  const valid = currentResults.filter(r => r.score !== null);
+
+  document.getElementById("tractCount").textContent = valid.length;
+  document.getElementById("topTract").textContent =
+    valid.length ? valid[0].tract : "—";
+  document.getElementById("topScore").textContent =
+    valid.length ? valid[0].score.toFixed(3) : "—";
+
+  document.getElementById("scenarioStatus").textContent =
+    `Current scenario: ${heatSlider.value}% heat vulnerability / ${100 - heatSlider.value}% access gap. ${valid.length} tracts scored.`;
+
+  renderTable();
+  renderMap();
+}
+
+function renderTable() {
+  const body = document.getElementById("rankingBody");
+  body.innerHTML = "";
+
+  currentResults.forEach((r, i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td class="rank">${r.score === null ? "—" : i + 1}</td>
+      <td>${escapeHtml(r.tract)}</td>
+      <td>${r.hvi === null ? "—" : r.hvi.toFixed(3)}</td>
+      <td>${Number.isFinite(r.access) ? r.access : "—"}</td>
+      <td><strong>${r.score === null ? "No data" : r.score.toFixed(3)}</strong></td>
+    `;
+    body.appendChild(tr);
+  });
+}
+
+function renderMap() {
+  if (geoLayer) map.removeLayer(geoLayer);
+
+  const scoreLookup = new Map(
+    currentResults.map(r => [String(r.geoid), r])
+  );
+
+  geoLayer = L.geoJSON(features, {
+    style: feature => {
+      const r = scoreLookup.get(String(feature.properties.GEOID));
+      return {
+        color: "#45545f",
+        weight: 1,
+        fillColor: r ? colorFor(r.score) : "#b8bec4",
+        fillOpacity: 0.72
+      };
+    },
+    onEachFeature: (feature, layer) => {
+      const r = scoreLookup.get(String(feature.properties.GEOID));
+      if (!r) return;
+
+      layer.bindPopup(`
+        <strong>Census Tract ${escapeHtml(r.tract)}</strong><br>
+        GEOID: ${escapeHtml(r.geoid)}<br>
+        Heat vulnerability: ${r.hvi === null ? "Missing" : r.hvi.toFixed(3)}<br>
+        Access gap: ${r.access}<br>
+        Priority score: ${r.score === null ? "Not scored" : r.score.toFixed(3)}
+      `);
+      layer.on("mouseover", () => layer.setStyle({
+        weight: 3, color: "#172b3a"
+      }));
+      layer.on("mouseout", () => geoLayer.resetStyle(layer));
+    }
+  }).addTo(map);
+}
+
+heatSlider.addEventListener("input", calculate);
+
+document.querySelectorAll("[data-heat]").forEach(button => {
+  button.addEventListener("click", () => {
+    heatSlider.value = button.dataset.heat;
+    calculate();
+  });
+});
+
+document.getElementById("downloadCsv").addEventListener("click", () => {
+  const header = ["rank","CTLabel","GEOID","HVI_01","no_center_025","sdss_score"];
+  const rows = currentResults.map((r, i) => [
+    r.score === null ? "" : i + 1,
+    r.tract,
+    r.geoid,
+    r.hvi ?? "",
+    r.access,
+    r.score === null ? "" : r.score.toFixed(6)
+  ]);
+  const csv = [header, ...rows].map(row =>
+    row.map(value => `"${String(value ?? "").replace(/"/g,'""')}"`).join(",")
+  ).join("\n");
+
+  const blob = new Blob(["\ufeff" + csv], {type:"text/csv;charset=utf-8;"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "east_harlem_sdss_rankings.csv";
+  a.click();
+  URL.revokeObjectURL(url);
+});
+
+fetch(DATA_URL)
+  .then(response => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  })
+  .then(data => {
+    features = data.features || [];
+    if (!features.length) throw new Error("No census tracts found.");
+    calculate();
+    map.fitBounds(geoLayer.getBounds());
+  })
+  .catch(error => {
+    document.getElementById("scenarioStatus").textContent =
+      "Could not load spatial data: " + error.message;
+    document.getElementById("rankingBody").innerHTML =
+      `<tr><td colspan="5">Data loading failed. Check the published data file path.</td></tr>`;
+  });
+</script>
+</body>
+</html>

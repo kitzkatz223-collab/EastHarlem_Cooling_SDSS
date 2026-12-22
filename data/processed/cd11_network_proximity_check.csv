@@ -1,0 +1,11 @@
+facility_id,facility_name,nearest_segment_id,nearest_street,network_scope,distance_ft,distance_m
+1,Gaylord White OAC,9005748,EAST 104 STREET,CD11_CORE,20.99,6.4
+2,CBN Leonard Covello (ISC) Senior Program OAC,0068373,EAST 109 STREET,CD11_CORE,21.07,6.42
+3,Lehman Village Senior Program (Social Club) OAC,9000112,MADISON AVENUE,CD11_CORE,20.9,6.37
+4,Carver OAC,9005031,EAST 102 STREET,CD11_CORE,20.98,6.4
+5,Jefferson OAC,9006139,1 AVENUE,CD11_CORE,20.87,6.36
+6,Corsi OAC,9000200,EAST 116 STREET,CD11_CORE,20.6,6.28
+10,Casabe Senior Houses aka East Harlem OAC,0069172,EAST 121 STREET,CD11_CORE,20.99,6.4
+12,Wagner Satellite OAC,9001057,EAST 120 STREET,CD11_CORE,21.02,6.41
+14,125th St Library,0069288,EAST 125 STREET,CD11_CORE,20.61,6.28
+16,Central Harlem SC Ctr Beatrice Lewis,0069198,EAST 126 STREET,CD11_CORE,20.97,6.39

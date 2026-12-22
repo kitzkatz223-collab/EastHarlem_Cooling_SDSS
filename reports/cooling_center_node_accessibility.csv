@@ -1,0 +1,1753 @@
+node_id,node_level,nearest_facility_id,nearest_facility_name,network_distance_ft,walking_distance_miles,walking_minutes
+9002098,M,3,Lehman Village Senior Program (Social Club) OAC,520.88,0.099,1.97
+0023745,M,3,Lehman Village Senior Program (Social Club) OAC,476.69,0.09,1.81
+9002420,M,1,Gaylord White OAC,201.27,0.038,0.76
+0023826,M,1,Gaylord White OAC,464.23,0.088,1.76
+0023756,M,3,Lehman Village Senior Program (Social Club) OAC,804.89,0.152,3.05
+0023759,M,3,Lehman Village Senior Program (Social Club) OAC,351.67,0.067,1.33
+0023732,M,4,Carver OAC,886.41,0.168,3.36
+0023820,M,1,Gaylord White OAC,810.76,0.154,3.07
+0023680,M,4,Carver OAC,177.45,0.034,0.67
+0023681,M,4,Carver OAC,437.63,0.083,1.66
+0077877,M,1,Gaylord White OAC,2089.44,0.396,7.91
+0023833,M,1,Gaylord White OAC,1619.79,0.307,6.14
+0023666,M,4,Carver OAC,2195.61,0.416,8.32
+0023727,M,4,Carver OAC,1933.08,0.366,7.32
+0023678,M,4,Carver OAC,945.21,0.179,3.58
+0023685,M,4,Carver OAC,1207.64,0.229,4.57
+0041983,M,1,Gaylord White OAC,3225.01,0.611,12.22
+0041986,M,1,Gaylord White OAC,2954.0,0.559,11.19
+0042659,M,16,Central Harlem SC Ctr Beatrice Lewis,1628.04,0.308,6.17
+0042660,M,16,Central Harlem SC Ctr Beatrice Lewis,1612.6,0.305,6.11
+0042156,M,12,Wagner Satellite OAC,699.45,0.132,2.65
+0042159,M,12,Wagner Satellite OAC,989.3,0.187,3.75
+0042002,M,1,Gaylord White OAC,731.04,0.138,2.77
+0042003,M,2,CBN Leonard Covello (ISC) Senior Program OAC,928.91,0.176,3.52
+0042447,M,16,Central Harlem SC Ctr Beatrice Lewis,3078.91,0.583,11.66
+0042501,M,16,Central Harlem SC Ctr Beatrice Lewis,2569.24,0.487,9.73
+0042448,M,16,Central Harlem SC Ctr Beatrice Lewis,3339.86,0.633,12.65
+0042479,M,6,Corsi OAC,628.92,0.119,2.38
+0042121,M,12,Wagner Satellite OAC,1120.39,0.212,4.24
+0041985,M,1,Gaylord White OAC,2000.84,0.379,7.58
+0041997,M,1,Gaylord White OAC,1737.76,0.329,6.58
+0042007,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1364.9,0.259,5.17
+0042010,M,2,CBN Leonard Covello (ISC) Senior Program OAC,658.51,0.125,2.49
+0042424,M,6,Corsi OAC,1076.81,0.204,4.08
+0042072,M,6,Corsi OAC,367.0,0.07,1.39
+0077875,M,10,Casabe Senior Houses aka East Harlem OAC,1416.88,0.268,5.37
+0042494,M,10,Casabe Senior Houses aka East Harlem OAC,949.93,0.18,3.6
+0024273,M,10,Casabe Senior Houses aka East Harlem OAC,3022.41,0.572,11.45
+0024278,M,10,Casabe Senior Houses aka East Harlem OAC,2855.21,0.541,10.82
+0078306,M,16,Central Harlem SC Ctr Beatrice Lewis,1583.78,0.3,6.0
+0042502,M,16,Central Harlem SC Ctr Beatrice Lewis,1539.26,0.292,5.83
+0077876,M,14,125th St Library,1179.17,0.223,4.47
+0042495,M,14,125th St Library,712.34,0.135,2.7
+0078056,M,16,Central Harlem SC Ctr Beatrice Lewis,1841.12,0.349,6.97
+0042503,M,16,Central Harlem SC Ctr Beatrice Lewis,1798.76,0.341,6.81
+0042484,M,10,Casabe Senior Houses aka East Harlem OAC,427.21,0.081,1.62
+0042487,M,10,Casabe Senior Houses aka East Harlem OAC,688.47,0.13,2.61
+0023831,M,1,Gaylord White OAC,1115.99,0.211,4.23
+0023837,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1093.58,0.207,4.14
+0042477,M,10,Casabe Senior Houses aka East Harlem OAC,901.82,0.171,3.42
+0042480,M,6,Corsi OAC,890.83,0.169,3.37
+0042119,M,6,Corsi OAC,704.57,0.133,2.67
+0042120,M,6,Corsi OAC,986.6,0.187,3.74
+0023843,M,3,Lehman Village Senior Program (Social Club) OAC,1368.41,0.259,5.18
+0042008,M,2,CBN Leonard Covello (ISC) Senior Program OAC,129.06,0.024,0.49
+0042009,M,2,CBN Leonard Covello (ISC) Senior Program OAC,396.79,0.075,1.5
+0042422,M,10,Casabe Senior Houses aka East Harlem OAC,951.82,0.18,3.61
+0042423,M,10,Casabe Senior Houses aka East Harlem OAC,690.34,0.131,2.61
+9003180,M,5,Jefferson OAC,761.08,0.144,2.88
+0042073,M,5,Jefferson OAC,450.22,0.085,1.71
+0042056,M,5,Jefferson OAC,893.11,0.169,3.38
+0042066,M,5,Jefferson OAC,631.73,0.12,2.39
+9002524,M,6,Corsi OAC,1807.73,0.342,6.85
+0042012,M,6,Corsi OAC,1586.38,0.3,6.01
+9002704,M,1,Gaylord White OAC,1525.18,0.289,5.78
+0042001,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1471.62,0.279,5.57
+0042548,M,16,Central Harlem SC Ctr Beatrice Lewis,574.14,0.109,2.17
+0042696,M,16,Central Harlem SC Ctr Beatrice Lewis,1267.64,0.24,4.8
+0023838,M,2,CBN Leonard Covello (ISC) Senior Program OAC,837.23,0.159,3.17
+0042006,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1104.32,0.209,4.18
+9002817,M,10,Casabe Senior Houses aka East Harlem OAC,691.1,0.131,2.62
+0042513,M,16,Central Harlem SC Ctr Beatrice Lewis,4387.6,0.831,16.62
+0042514,M,16,Central Harlem SC Ctr Beatrice Lewis,4668.06,0.884,17.68
+9002592,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1734.61,0.329,6.57
+0072241,M,5,Jefferson OAC,1588.94,0.301,6.02
+9003225,M,5,Jefferson OAC,131.77,0.025,0.5
+9003229,M,5,Jefferson OAC,154.81,0.029,0.59
+0023737,M,4,Carver OAC,1209.87,0.229,4.58
+0077986,M,4,Carver OAC,1253.17,0.237,4.75
+0064935,M,12,Wagner Satellite OAC,1234.44,0.234,4.68
+0064936,M,12,Wagner Satellite OAC,1097.24,0.208,4.16
+9003641,M,12,Wagner Satellite OAC,785.58,0.149,2.98
+0064937,M,12,Wagner Satellite OAC,740.71,0.14,2.81
+0042050,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1845.51,0.35,6.99
+0042057,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1918.11,0.363,7.27
+0078367,M,16,Central Harlem SC Ctr Beatrice Lewis,1500.55,0.284,5.68
+9042233,M,14,125th St Library,1174.65,0.222,4.45
+0066100,M,14,125th St Library,1129.76,0.214,4.28
+9001981,M,4,Carver OAC,149.05,0.028,0.56
+0078440,M,4,Carver OAC,332.28,0.063,1.26
+0096902,M,14,125th St Library,7360.17,1.394,27.88
+0104256,M,14,125th St Library,7016.95,1.329,26.58
+0042164,Q,12,Wagner Satellite OAC,969.32,0.184,3.67
+0090366,Q,12,Wagner Satellite OAC,989.83,0.187,3.75
+0104170,Q,12,Wagner Satellite OAC,923.99,0.175,3.5
+0084231,Q,12,Wagner Satellite OAC,945.63,0.179,3.58
+0078388,M,14,125th St Library,5532.08,1.048,20.95
+0078387,M,14,125th St Library,5533.05,1.048,20.96
+0084291,M,14,125th St Library,7238.25,1.371,27.42
+0078463,M,14,125th St Library,7256.87,1.374,27.49
+0077985,M,1,Gaylord White OAC,1517.73,0.287,5.75
+0023739,M,1,Gaylord White OAC,1046.2,0.198,3.96
+0075229,M,1,Gaylord White OAC,2356.0,0.446,8.92
+0023816,M,1,Gaylord White OAC,2284.5,0.433,8.65
+0023723,M,1,Gaylord White OAC,2108.3,0.399,7.99
+9002097,M,1,Gaylord White OAC,2011.71,0.381,7.62
+0078017,M,3,Lehman Village Senior Program (Social Club) OAC,899.57,0.17,3.41
+0023686,M,4,Carver OAC,1469.0,0.278,5.56
+0023757,M,3,Lehman Village Senior Program (Social Club) OAC,213.98,0.041,0.81
+0078304,M,3,Lehman Village Senior Program (Social Club) OAC,1857.78,0.352,7.04
+0024262,M,3,Lehman Village Senior Program (Social Club) OAC,1899.14,0.36,7.19
+9002180,M,3,Lehman Village Senior Program (Social Club) OAC,1663.25,0.315,6.3
+0024201,M,3,Lehman Village Senior Program (Social Club) OAC,1838.2,0.348,6.96
+0023829,M,1,Gaylord White OAC,553.14,0.105,2.1
+0023830,M,1,Gaylord White OAC,834.48,0.158,3.16
+0024266,M,10,Casabe Senior Houses aka East Harlem OAC,2159.44,0.409,8.18
+0024269,M,10,Casabe Senior Houses aka East Harlem OAC,1713.02,0.324,6.49
+0023687,M,3,Lehman Village Senior Program (Social Club) OAC,1527.54,0.289,5.79
+0023689,M,3,Lehman Village Senior Program (Social Club) OAC,1247.85,0.236,4.73
+0023668,M,4,Carver OAC,1226.1,0.232,4.64
+0023669,M,4,Carver OAC,960.75,0.182,3.64
+0023734,M,1,Gaylord White OAC,1066.34,0.202,4.04
+9002294,M,3,Lehman Village Senior Program (Social Club) OAC,1572.08,0.298,5.95
+0023742,M,4,Carver OAC,961.38,0.182,3.64
+9002024,M,4,Carver OAC,1109.18,0.21,4.2
+0023741,M,1,Gaylord White OAC,1056.37,0.2,4.0
+0078055,M,3,Lehman Village Senior Program (Social Club) OAC,1091.85,0.207,4.14
+0023842,M,3,Lehman Village Senior Program (Social Club) OAC,1133.54,0.215,4.29
+0023804,M,1,Gaylord White OAC,3035.35,0.575,11.5
+0078784,M,4,Carver OAC,414.86,0.079,1.57
+0042544,M,14,125th St Library,205.15,0.039,0.78
+0042489,M,10,Casabe Senior Houses aka East Harlem OAC,644.96,0.122,2.44
+0042490,M,14,125th St Library,748.52,0.142,2.84
+0042122,M,12,Wagner Satellite OAC,859.45,0.163,3.26
+0042536,M,12,Wagner Satellite OAC,589.07,0.112,2.23
+0042431,M,10,Casabe Senior Houses aka East Harlem OAC,428.43,0.081,1.62
+0042483,M,10,Casabe Senior Houses aka East Harlem OAC,634.94,0.12,2.41
+0078434,M,16,Central Harlem SC Ctr Beatrice Lewis,2255.13,0.427,8.54
+0042500,M,16,Central Harlem SC Ctr Beatrice Lewis,2302.06,0.436,8.72
+9003015,M,5,Jefferson OAC,626.35,0.119,2.37
+0042068,M,5,Jefferson OAC,357.58,0.068,1.35
+0042439,M,14,125th St Library,2245.89,0.425,8.51
+0042440,M,16,Central Harlem SC Ctr Beatrice Lewis,2040.74,0.387,7.73
+0042436,M,14,125th St Library,1734.33,0.328,6.57
+0042497,M,16,Central Harlem SC Ctr Beatrice Lewis,767.18,0.145,2.91
+9003277,M,16,Central Harlem SC Ctr Beatrice Lewis,993.89,0.188,3.76
+0042123,M,12,Wagner Satellite OAC,961.27,0.182,3.64
+9003256,M,5,Jefferson OAC,288.52,0.055,1.09
+9003289,M,5,Jefferson OAC,413.54,0.078,1.57
+0042481,M,6,Corsi OAC,1157.89,0.219,4.39
+0042506,M,16,Central Harlem SC Ctr Beatrice Lewis,1027.58,0.195,3.89
+0042552,M,16,Central Harlem SC Ctr Beatrice Lewis,1286.56,0.244,4.87
+0078796,M,10,Casabe Senior Houses aka East Harlem OAC,1163.14,0.22,4.41
+0042478,M,10,Casabe Senior Houses aka East Harlem OAC,645.95,0.122,2.45
+0042507,M,16,Central Harlem SC Ctr Beatrice Lewis,3609.49,0.684,13.67
+0042509,M,16,Central Harlem SC Ctr Beatrice Lewis,3099.37,0.587,11.74
+9002521,M,1,Gaylord White OAC,1452.02,0.275,5.5
+0042556,M,16,Central Harlem SC Ctr Beatrice Lewis,1546.3,0.293,5.86
+0078528,M,16,Central Harlem SC Ctr Beatrice Lewis,972.17,0.184,3.68
+0042496,M,16,Central Harlem SC Ctr Beatrice Lewis,507.16,0.096,1.92
+9002462,M,1,Gaylord White OAC,629.13,0.119,2.38
+0042058,M,5,Jefferson OAC,1194.91,0.226,4.53
+9002866,M,6,Corsi OAC,661.51,0.125,2.51
+0042070,M,6,Corsi OAC,377.19,0.071,1.43
+0042508,M,16,Central Harlem SC Ctr Beatrice Lewis,2828.6,0.536,10.71
+0078610,M,6,Corsi OAC,1771.76,0.336,6.71
+0042420,M,6,Corsi OAC,1302.51,0.247,4.93
+0042059,M,5,Jefferson OAC,933.13,0.177,3.53
+0042492,M,14,125th St Library,1224.16,0.232,4.64
+0100650,Q,5,Jefferson OAC,1311.32,0.248,4.97
+0084187,Q,5,Jefferson OAC,1357.92,0.257,5.14
+9002122,M,1,Gaylord White OAC,2276.74,0.431,8.62
+0042418,M,10,Casabe Senior Houses aka East Harlem OAC,1723.68,0.326,6.53
+0077978,M,10,Casabe Senior Houses aka East Harlem OAC,1686.23,0.319,6.39
+0023839,M,3,Lehman Village Senior Program (Social Club) OAC,623.7,0.118,2.36
+9002304,M,3,Lehman Village Senior Program (Social Club) OAC,952.08,0.18,3.61
+0042499,M,16,Central Harlem SC Ctr Beatrice Lewis,2309.44,0.437,8.75
+9003635,M,12,Wagner Satellite OAC,737.43,0.14,2.79
+0064938,M,12,Wagner Satellite OAC,826.65,0.157,3.13
+0023735,M,4,Carver OAC,373.06,0.071,1.41
+0078368,M,16,Central Harlem SC Ctr Beatrice Lewis,1758.0,0.333,6.66
+0023662,M,4,Carver OAC,2280.92,0.432,8.64
+0078160,M,4,Carver OAC,2308.77,0.437,8.75
+0042542,M,16,Central Harlem SC Ctr Beatrice Lewis,752.32,0.142,2.85
+0066103,M,16,Central Harlem SC Ctr Beatrice Lewis,803.96,0.152,3.05
+0023832,M,3,Lehman Village Senior Program (Social Club) OAC,722.11,0.137,2.74
+0078669,M,3,Lehman Village Senior Program (Social Club) OAC,764.93,0.145,2.9
+9002046,M,4,Carver OAC,981.62,0.186,3.72
+0078439,M,4,Carver OAC,1168.88,0.221,4.43
+0024268,M,10,Casabe Senior Houses aka East Harlem OAC,1974.23,0.374,7.48
+0078701,M,10,Casabe Senior Houses aka East Harlem OAC,1506.27,0.285,5.71
+0066102,M,14,125th St Library,628.3,0.119,2.38
+0069720,M,14,125th St Library,1239.61,0.235,4.7
+0078551,M,14,125th St Library,6861.27,1.299,25.99
+0104258,M,14,125th St Library,6578.08,1.246,24.92
+0078612,M,14,125th St Library,7224.31,1.368,27.36
+0077890,M,14,125th St Library,7532.07,1.427,28.53
+0097161,M,14,125th St Library,7617.31,1.443,28.85
+0078406,M,14,125th St Library,7862.64,1.489,29.78
+0041993,M,1,Gaylord White OAC,2579.02,0.488,9.77
+0041996,M,1,Gaylord White OAC,2460.27,0.466,9.32
+0042594,M,16,Central Harlem SC Ctr Beatrice Lewis,4893.9,0.927,18.54
+0108210,M,16,Central Harlem SC Ctr Beatrice Lewis,5043.45,0.955,19.1
+0041989,M,1,Gaylord White OAC,2836.17,0.537,10.74
+0104130,M,1,Gaylord White OAC,2751.62,0.521,10.42
+0042580,M,16,Central Harlem SC Ctr Beatrice Lewis,4734.27,0.897,17.93
+0091594,M,16,Central Harlem SC Ctr Beatrice Lewis,4809.03,0.911,18.22
+0084181,M,14,125th St Library,6970.59,1.32,26.4
+0042808,M,14,125th St Library,5416.53,1.026,20.52
+9002320,M,3,Lehman Village Senior Program (Social Club) OAC,2317.24,0.439,8.78
+9002369,M,3,Lehman Village Senior Program (Social Club) OAC,2116.9,0.401,8.02
+9002345,M,3,Lehman Village Senior Program (Social Club) OAC,874.79,0.166,3.31
+0023836,M,3,Lehman Village Senior Program (Social Club) OAC,1106.97,0.21,4.19
+0023729,M,4,Carver OAC,1409.41,0.267,5.34
+0023730,M,4,Carver OAC,1148.54,0.218,4.35
+0023817,M,1,Gaylord White OAC,1772.15,0.336,6.71
+0023819,M,1,Gaylord White OAC,2524.29,0.478,9.56
+0023755,M,3,Lehman Village Senior Program (Social Club) OAC,472.17,0.089,1.79
+0023754,M,3,Lehman Village Senior Program (Social Club) OAC,645.72,0.122,2.45
+9011617,M,4,Carver OAC,1492.97,0.283,5.66
+0023674,M,4,Carver OAC,1202.85,0.228,4.56
+0024200,M,3,Lehman Village Senior Program (Social Club) OAC,1074.73,0.204,4.07
+9002183,M,3,Lehman Village Senior Program (Social Club) OAC,789.87,0.15,2.99
+0023743,M,3,Lehman Village Senior Program (Social Club) OAC,1020.27,0.193,3.86
+0078412,M,4,Carver OAC,1954.99,0.37,7.41
+0023670,M,4,Carver OAC,1999.32,0.379,7.57
+0023821,M,1,Gaylord White OAC,538.5,0.102,2.04
+0023749,M,3,Lehman Village Senior Program (Social Club) OAC,984.5,0.186,3.73
+0023725,M,1,Gaylord White OAC,2573.74,0.487,9.75
+0024258,M,3,Lehman Village Senior Program (Social Club) OAC,2131.18,0.404,8.07
+0023677,M,4,Carver OAC,684.9,0.13,2.59
+9002290,M,3,Lehman Village Senior Program (Social Club) OAC,1026.98,0.195,3.89
+9002306,M,3,Lehman Village Senior Program (Social Club) OAC,1232.81,0.233,4.67
+9002241,M,1,Gaylord White OAC,739.47,0.14,2.8
+9002337,M,1,Gaylord White OAC,1150.15,0.218,4.36
+0023824,M,1,Gaylord White OAC,987.8,0.187,3.74
+0024264,M,3,Lehman Village Senior Program (Social Club) OAC,2413.17,0.457,9.14
+0023615,M,4,Carver OAC,2271.02,0.43,8.6
+0023618,M,4,Carver OAC,1770.25,0.335,6.71
+0023751,M,3,Lehman Village Senior Program (Social Club) OAC,650.92,0.123,2.47
+0023753,M,3,Lehman Village Senior Program (Social Club) OAC,741.09,0.14,2.81
+9002291,M,1,Gaylord White OAC,486.84,0.092,1.84
+0023828,M,1,Gaylord White OAC,286.46,0.054,1.09
+0042047,M,2,CBN Leonard Covello (ISC) Senior Program OAC,2133.05,0.404,8.08
+0042654,M,16,Central Harlem SC Ctr Beatrice Lewis,1454.54,0.275,5.51
+0042550,M,16,Central Harlem SC Ctr Beatrice Lewis,1148.09,0.217,4.35
+0042595,M,16,Central Harlem SC Ctr Beatrice Lewis,5062.89,0.959,19.18
+9002767,M,10,Casabe Senior Houses aka East Harlem OAC,607.33,0.115,2.3
+0072247,M,5,Jefferson OAC,173.26,0.033,0.66
+0042069,M,5,Jefferson OAC,194.27,0.037,0.74
+9003579,M,12,Wagner Satellite OAC,180.94,0.034,0.69
+0078131,M,10,Casabe Senior Houses aka East Harlem OAC,718.59,0.136,2.72
+0042429,M,10,Casabe Senior Houses aka East Harlem OAC,675.23,0.128,2.56
+9002569,M,2,CBN Leonard Covello (ISC) Senior Program OAC,660.18,0.125,2.5
+0042444,M,16,Central Harlem SC Ctr Beatrice Lewis,1790.7,0.339,6.78
+0042498,M,16,Central Harlem SC Ctr Beatrice Lewis,2049.13,0.388,7.76
+0042549,M,16,Central Harlem SC Ctr Beatrice Lewis,1002.89,0.19,3.8
+0042476,M,10,Casabe Senior Houses aka East Harlem OAC,1167.04,0.221,4.42
+0078887,M,10,Casabe Senior Houses aka East Harlem OAC,981.51,0.186,3.72
+0042430,M,10,Casabe Senior Houses aka East Harlem OAC,936.35,0.177,3.55
+9002429,M,1,Gaylord White OAC,909.7,0.172,3.45
+0023825,M,1,Gaylord White OAC,724.88,0.137,2.75
+0042434,M,10,Casabe Senior Houses aka East Harlem OAC,1722.79,0.326,6.53
+0042435,M,10,Casabe Senior Houses aka East Harlem OAC,1978.54,0.375,7.49
+0042004,M,2,CBN Leonard Covello (ISC) Senior Program OAC,395.99,0.075,1.5
+0078652,M,10,Casabe Senior Houses aka East Harlem OAC,1769.64,0.335,6.7
+0042441,M,16,Central Harlem SC Ctr Beatrice Lewis,2300.62,0.436,8.71
+0042545,M,16,Central Harlem SC Ctr Beatrice Lewis,44.52,0.008,0.17
+0023844,M,3,Lehman Village Senior Program (Social Club) OAC,1633.88,0.309,6.19
+0078307,M,14,125th St Library,1273.26,0.241,4.82
+9002803,M,5,Jefferson OAC,1070.84,0.203,4.06
+0042065,M,5,Jefferson OAC,879.41,0.167,3.33
+9002493,M,1,Gaylord White OAC,557.18,0.106,2.11
+0042438,M,10,Casabe Senior Houses aka East Harlem OAC,1459.85,0.276,5.53
+0042426,M,10,Casabe Senior Houses aka East Harlem OAC,1203.28,0.228,4.56
+9002143,M,3,Lehman Village Senior Program (Social Club) OAC,636.06,0.12,2.41
+9002168,M,3,Lehman Village Senior Program (Social Club) OAC,828.76,0.157,3.14
+0023736,M,1,Gaylord White OAC,1558.13,0.295,5.9
+0023840,M,3,Lehman Village Senior Program (Social Club) OAC,598.57,0.113,2.27
+0078016,M,3,Lehman Village Senior Program (Social Club) OAC,636.14,0.12,2.41
+0023841,M,3,Lehman Village Senior Program (Social Club) OAC,864.26,0.164,3.27
+0042634,M,12,Wagner Satellite OAC,1475.35,0.279,5.59
+0065143,M,12,Wagner Satellite OAC,1527.37,0.289,5.79
+9003147,M,5,Jefferson OAC,268.56,0.051,1.02
+9003171,M,5,Jefferson OAC,184.76,0.035,0.7
+0078529,M,10,Casabe Senior Houses aka East Harlem OAC,897.42,0.17,3.4
+0042437,M,10,Casabe Senior Houses aka East Harlem OAC,1198.87,0.227,4.54
+0078530,M,10,Casabe Senior Houses aka East Harlem OAC,1156.26,0.219,4.38
+0042593,M,16,Central Harlem SC Ctr Beatrice Lewis,5925.28,1.122,22.44
+0078536,M,16,Central Harlem SC Ctr Beatrice Lewis,5883.0,1.114,22.28
+0066101,M,14,125th St Library,1031.37,0.195,3.91
+0078495,M,10,Casabe Senior Houses aka East Harlem OAC,1242.6,0.235,4.71
+0071497,Q,1,Gaylord White OAC,2975.56,0.564,11.27
+0084265,Q,1,Gaylord White OAC,2994.81,0.567,11.34
+9003210,M,5,Jefferson OAC,1843.67,0.349,6.98
+0104164,M,5,Jefferson OAC,1583.67,0.3,6.0
+0096928,M,14,125th St Library,7634.55,1.446,28.92
+0077891,M,14,125th St Library,7602.77,1.44,28.8
+0097295,M,1,Gaylord White OAC,8283.21,1.569,31.38
+0097291,M,1,Gaylord White OAC,8263.1,1.565,31.3
+0078537,M,16,Central Harlem SC Ctr Beatrice Lewis,5800.03,1.098,21.97
+0024265,M,10,Casabe Senior Houses aka East Harlem OAC,2421.06,0.459,9.17
+0077950,M,3,Lehman Village Senior Program (Social Club) OAC,947.68,0.179,3.59
+0023748,M,3,Lehman Village Senior Program (Social Club) OAC,985.45,0.187,3.73
+9001933,M,4,Carver OAC,288.44,0.055,1.09
+9002437,M,1,Gaylord White OAC,1874.44,0.355,7.1
+0041984,M,1,Gaylord White OAC,2261.28,0.428,8.57
+0078334,M,4,Carver OAC,2246.1,0.425,8.51
+0077951,M,3,Lehman Village Senior Program (Social Club) OAC,681.05,0.129,2.58
+9001964,M,4,Carver OAC,2081.21,0.394,7.88
+0023728,M,4,Carver OAC,1671.1,0.316,6.33
+0023758,M,3,Lehman Village Senior Program (Social Club) OAC,84.44,0.016,0.32
+0078710,M,3,Lehman Village Senior Program (Social Club) OAC,554.13,0.105,2.1
+0023676,M,4,Carver OAC,946.26,0.179,3.58
+0023679,M,4,Carver OAC,440.52,0.083,1.67
+9001997,M,4,Carver OAC,839.04,0.159,3.18
+9002082,M,1,Gaylord White OAC,2018.49,0.382,7.65
+9001918,M,4,Carver OAC,642.71,0.122,2.43
+0023827,M,1,Gaylord White OAC,1337.92,0.253,5.07
+0042157,M,12,Wagner Satellite OAC,437.95,0.083,1.66
+9003145,M,16,Central Harlem SC Ctr Beatrice Lewis,1369.44,0.259,5.19
+9002932,M,5,Jefferson OAC,913.46,0.173,3.46
+9002870,M,10,Casabe Senior Houses aka East Harlem OAC,931.66,0.176,3.53
+9003190,M,6,Corsi OAC,519.35,0.098,1.97
+FACILITY,16,16,Central Harlem SC Ctr Beatrice Lewis,20.97,0.004,0.08
+9002849,M,5,Jefferson OAC,981.54,0.186,3.72
+0042491,M,14,125th St Library,486.91,0.092,1.84
+0042539,M,14,125th St Library,819.46,0.155,3.1
+0042482,M,10,Casabe Senior Houses aka East Harlem OAC,165.67,0.031,0.63
+9002389,M,3,Lehman Village Senior Program (Social Club) OAC,1825.97,0.346,6.92
+9002401,M,3,Lehman Village Senior Program (Social Club) OAC,1906.84,0.361,7.22
+9002598,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1561.48,0.296,5.91
+0042011,M,2,CBN Leonard Covello (ISC) Senior Program OAC,929.63,0.176,3.52
+0023823,M,1,Gaylord White OAC,972.8,0.184,3.68
+9003012,M,16,Central Harlem SC Ctr Beatrice Lewis,4113.14,0.779,15.58
+0042054,M,2,CBN Leonard Covello (ISC) Senior Program OAC,938.53,0.178,3.56
+0042055,M,2,CBN Leonard Covello (ISC) Senior Program OAC,665.64,0.126,2.52
+FACILITY,2,2,CBN Leonard Covello (ISC) Senior Program OAC,21.07,0.004,0.08
+0078532,M,10,Casabe Senior Houses aka East Harlem OAC,638.04,0.121,2.42
+0078702,M,10,Casabe Senior Houses aka East Harlem OAC,1244.58,0.236,4.71
+0042427,M,10,Casabe Senior Houses aka East Harlem OAC,1199.76,0.227,4.54
+0042071,M,6,Corsi OAC,85.22,0.016,0.32
+0042488,M,10,Casabe Senior Houses aka East Harlem OAC,383.27,0.073,1.45
+0042598,M,16,Central Harlem SC Ctr Beatrice Lewis,5341.71,1.012,20.23
+0078308,M,16,Central Harlem SC Ctr Beatrice Lewis,1066.43,0.202,4.04
+0042493,M,16,Central Harlem SC Ctr Beatrice Lewis,1019.21,0.193,3.86
+0078923,M,16,Central Harlem SC Ctr Beatrice Lewis,3941.99,0.747,14.93
+0042516,M,16,Central Harlem SC Ctr Beatrice Lewis,3884.31,0.736,14.71
+0042162,M,12,Wagner Satellite OAC,622.91,0.118,2.36
+0077878,M,3,Lehman Village Senior Program (Social Club) OAC,1028.33,0.195,3.9
+0023738,M,1,Gaylord White OAC,1568.53,0.297,5.94
+0078754,M,1,Gaylord White OAC,1527.64,0.289,5.79
+0078161,M,4,Carver OAC,2042.37,0.387,7.74
+0070230,M,16,Central Harlem SC Ctr Beatrice Lewis,1807.98,0.342,6.85
+0071496,Q,1,Gaylord White OAC,3022.14,0.572,11.45
+0071501,M,16,Central Harlem SC Ctr Beatrice Lewis,5825.89,1.103,22.07
+0071500,O,16,Central Harlem SC Ctr Beatrice Lewis,5918.25,1.121,22.42
+9032914,M,14,125th St Library,8051.92,1.525,30.5
+0097352,M,14,125th St Library,7743.93,1.467,29.33
+0023807,M,1,Gaylord White OAC,3544.8,0.671,13.43
+0104104,M,1,Gaylord White OAC,3523.75,0.667,13.35
+0042045,M,1,Gaylord White OAC,2228.81,0.422,8.44
+0104167,M,5,Jefferson OAC,1131.96,0.214,4.29
+0100650,M,5,Jefferson OAC,1287.53,0.244,4.88
+0078905,M,14,125th St Library,5658.28,1.072,21.43
+0096335,M,14,125th St Library,6552.79,1.241,24.82
+0078916,M,14,125th St Library,6525.92,1.236,24.72
+0023722,M,1,Gaylord White OAC,2395.35,0.454,9.07
+0023733,M,1,Gaylord White OAC,1328.4,0.252,5.03
+0023834,M,3,Lehman Village Senior Program (Social Club) OAC,1494.47,0.283,5.66
+0023731,M,1,Gaylord White OAC,1592.19,0.302,6.03
+0023744,M,3,Lehman Village Senior Program (Social Club) OAC,738.44,0.14,2.8
+9002179,M,1,Gaylord White OAC,1231.85,0.233,4.67
+0078704,M,4,Carver OAC,1619.68,0.307,6.14
+9002280,M,1,Gaylord White OAC,2006.52,0.38,7.6
+0024270,M,10,Casabe Senior Houses aka East Harlem OAC,2407.25,0.456,9.12
+0024271,M,10,Casabe Senior Houses aka East Harlem OAC,2497.67,0.473,9.46
+0078765,M,3,Lehman Village Senior Program (Social Club) OAC,1491.16,0.282,5.65
+0023746,M,3,Lehman Village Senior Program (Social Club) OAC,1528.31,0.289,5.79
+0042112,Q,5,Jefferson OAC,1377.78,0.261,5.22
+0042646,M,12,Wagner Satellite OAC,1587.24,0.301,6.01
+0042648,M,14,125th St Library,1402.4,0.266,5.31
+0042649,M,14,125th St Library,1297.08,0.246,4.91
+0042421,M,10,Casabe Senior Houses aka East Harlem OAC,1214.52,0.23,4.6
+0042005,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1199.61,0.227,4.54
+0042115,M,5,Jefferson OAC,1159.67,0.22,4.39
+0042117,M,12,Wagner Satellite OAC,1243.97,0.236,4.71
+0042540,M,14,125th St Library,545.79,0.103,2.07
+0042515,M,16,Central Harlem SC Ctr Beatrice Lewis,4926.93,0.933,18.66
+0042519,M,16,Central Harlem SC Ctr Beatrice Lewis,5168.81,0.979,19.58
+0042658,M,16,Central Harlem SC Ctr Beatrice Lewis,1447.48,0.274,5.48
+0077979,M,10,Casabe Senior Houses aka East Harlem OAC,1421.37,0.269,5.38
+0041998,M,1,Gaylord White OAC,1476.42,0.28,5.59
+0042443,M,16,Central Harlem SC Ctr Beatrice Lewis,1529.98,0.29,5.8
+0041999,M,1,Gaylord White OAC,1214.65,0.23,4.6
+9003320,M,16,Central Harlem SC Ctr Beatrice Lewis,3670.55,0.695,13.9
+0042569,M,16,Central Harlem SC Ctr Beatrice Lewis,3883.26,0.735,14.71
+0024261,M,3,Lehman Village Senior Program (Social Club) OAC,1962.51,0.372,7.43
+0042546,M,16,Central Harlem SC Ctr Beatrice Lewis,304.47,0.058,1.15
+0042485,M,10,Casabe Senior Houses aka East Harlem OAC,85.37,0.016,0.32
+0042419,M,10,Casabe Senior Houses aka East Harlem OAC,1460.58,0.277,5.53
+0042000,M,1,Gaylord White OAC,1477.11,0.28,5.6
+0078220,M,16,Central Harlem SC Ctr Beatrice Lewis,4287.66,0.812,16.24
+0042574,M,16,Central Harlem SC Ctr Beatrice Lewis,4257.52,0.806,16.13
+0090053,Q,1,Gaylord White OAC,3240.01,0.614,12.27
+0042103,Q,1,Gaylord White OAC,4136.16,0.783,15.67
+0042446,M,16,Central Harlem SC Ctr Beatrice Lewis,2819.26,0.534,10.68
+9003146,M,5,Jefferson OAC,2097.34,0.397,7.94
+0078057,M,16,Central Harlem SC Ctr Beatrice Lewis,2099.77,0.398,7.95
+0024259,M,3,Lehman Village Senior Program (Social Club) OAC,1388.89,0.263,5.26
+9002409,M,3,Lehman Village Senior Program (Social Club) OAC,1711.14,0.324,6.48
+0024263,M,6,Corsi OAC,1814.24,0.344,6.87
+0023812,M,1,Gaylord White OAC,3259.18,0.617,12.35
+0078421,M,16,Central Harlem SC Ctr Beatrice Lewis,5226.32,0.99,19.8
+0042694,M,16,Central Harlem SC Ctr Beatrice Lewis,1106.39,0.21,4.19
+0042504,M,16,Central Harlem SC Ctr Beatrice Lewis,2057.07,0.39,7.79
+0078482,M,16,Central Harlem SC Ctr Beatrice Lewis,2017.43,0.382,7.64
+0078731,M,3,Lehman Village Senior Program (Social Club) OAC,1941.15,0.368,7.35
+0102654,M,14,125th St Library,7472.06,1.415,28.3
+0071445,M,16,Central Harlem SC Ctr Beatrice Lewis,4837.89,0.916,18.33
+0078093,I,16,Central Harlem SC Ctr Beatrice Lewis,4822.54,0.913,18.27
+0078407,M,14,125th St Library,7871.41,1.491,29.82
+0078685,M,14,125th St Library,7718.25,1.462,29.24
+0104173,Q,12,Wagner Satellite OAC,839.95,0.159,3.18
+0099785,M,14,125th St Library,5827.71,1.104,22.07
+0024260,M,3,Lehman Village Senior Program (Social Club) OAC,1680.43,0.318,6.37
+0024272,M,10,Casabe Senior Houses aka East Harlem OAC,2762.55,0.523,10.46
+9002133,M,1,Gaylord White OAC,1490.5,0.282,5.65
+9002362,M,1,Gaylord White OAC,1367.74,0.259,5.18
+0023822,M,1,Gaylord White OAC,1243.5,0.236,4.71
+9001949,M,4,Carver OAC,2266.12,0.429,8.58
+0078366,M,3,Lehman Village Senior Program (Social Club) OAC,1176.85,0.223,4.46
+9002421,M,3,Lehman Village Senior Program (Social Club) OAC,1414.08,0.268,5.36
+9002258,M,1,Gaylord White OAC,1818.2,0.344,6.89
+0023682,M,4,Carver OAC,699.09,0.132,2.65
+0078703,M,4,Carver OAC,1882.7,0.357,7.13
+9002283,M,3,Lehman Village Senior Program (Social Club) OAC,849.92,0.161,3.22
+0023835,M,3,Lehman Village Senior Program (Social Club) OAC,1233.42,0.234,4.67
+0084257,Q,16,Central Harlem SC Ctr Beatrice Lewis,6078.46,1.151,23.02
+0042608,Q,16,Central Harlem SC Ctr Beatrice Lewis,6101.17,1.156,23.11
+9003269,M,16,Central Harlem SC Ctr Beatrice Lewis,3844.54,0.728,14.56
+0042565,M,16,Central Harlem SC Ctr Beatrice Lewis,3606.39,0.683,13.66
+0042114,M,5,Jefferson OAC,904.09,0.171,3.42
+0042432,M,10,Casabe Senior Houses aka East Harlem OAC,2352.39,0.446,8.91
+0078130,M,10,Casabe Senior Houses aka East Harlem OAC,981.09,0.186,3.72
+0042428,M,10,Casabe Senior Houses aka East Harlem OAC,937.67,0.178,3.55
+9003204,M,16,Central Harlem SC Ctr Beatrice Lewis,1631.67,0.309,6.18
+0042013,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1635.81,0.31,6.2
+9002851,M,10,Casabe Senior Houses aka East Harlem OAC,191.75,0.036,0.73
+0042150,M,12,Wagner Satellite OAC,1194.75,0.226,4.53
+0042015,M,6,Corsi OAC,1081.19,0.205,4.1
+9002469,M,1,Gaylord White OAC,1613.13,0.306,6.11
+9002900,M,5,Jefferson OAC,778.04,0.147,2.95
+0042067,M,5,Jefferson OAC,512.7,0.097,1.94
+FACILITY,14,14,125th St Library,20.61,0.004,0.08
+0042016,M,6,Corsi OAC,796.04,0.151,3.02
+0042592,M,16,Central Harlem SC Ctr Beatrice Lewis,5423.8,1.027,20.54
+0023799,M,1,Gaylord White OAC,3320.89,0.629,12.58
+0042442,M,16,Central Harlem SC Ctr Beatrice Lewis,2559.62,0.485,9.7
+0042604,M,16,Central Harlem SC Ctr Beatrice Lewis,5899.87,1.117,22.35
+9002549,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1778.11,0.337,6.74
+9003088,M,6,Corsi OAC,25.7,0.005,0.1
+9002907,M,6,Corsi OAC,687.35,0.13,2.6
+0072242,M,6,Corsi OAC,634.93,0.12,2.41
+0042581,I,16,Central Harlem SC Ctr Beatrice Lewis,4800.86,0.909,18.19
+9003620,M,12,Wagner Satellite OAC,1332.9,0.252,5.05
+0065133,M,12,Wagner Satellite OAC,1370.37,0.26,5.19
+9002096,M,3,Lehman Village Senior Program (Social Club) OAC,1291.55,0.245,4.89
+0066248,M,16,Central Harlem SC Ctr Beatrice Lewis,6046.44,1.145,22.9
+0042505,M,16,Central Harlem SC Ctr Beatrice Lewis,2314.39,0.438,8.77
+0078520,M,16,Central Harlem SC Ctr Beatrice Lewis,2273.87,0.431,8.61
+0078272,M,16,Central Harlem SC Ctr Beatrice Lewis,3295.15,0.624,12.48
+0078496,M,10,Casabe Senior Houses aka East Harlem OAC,1506.75,0.285,5.71
+0097346,M,14,125th St Library,7621.9,1.444,28.87
+0099790,M,14,125th St Library,5898.87,1.117,22.34
+0023740,M,1,Gaylord White OAC,794.22,0.15,3.01
+9002355,M,3,Lehman Village Senior Program (Social Club) OAC,1348.67,0.255,5.11
+9002153,M,3,Lehman Village Senior Program (Social Club) OAC,54.96,0.01,0.21
+FACILITY,3,3,Lehman Village Senior Program (Social Club) OAC,20.9,0.004,0.08
+0023665,M,4,Carver OAC,2476.88,0.469,9.38
+0023750,M,3,Lehman Village Senior Program (Social Club) OAC,722.07,0.137,2.74
+0091802,Q,16,Central Harlem SC Ctr Beatrice Lewis,6124.0,1.16,23.2
+0042609,Q,16,Central Harlem SC Ctr Beatrice Lewis,6156.96,1.166,23.32
+0042158,M,12,Wagner Satellite OAC,165.96,0.031,0.63
+0042161,M,12,Wagner Satellite OAC,1060.73,0.201,4.02
+0042425,M,10,Casabe Senior Houses aka East Harlem OAC,1457.63,0.276,5.52
+9002815,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1591.42,0.301,6.03
+FACILITY,10,10,Casabe Senior Houses aka East Harlem OAC,20.99,0.004,0.08
+9002785,M,1,Gaylord White OAC,2373.88,0.45,8.99
+9002674,M,6,Corsi OAC,1185.6,0.225,4.49
+0078531,M,10,Casabe Senior Houses aka East Harlem OAC,901.3,0.171,3.41
+9002612,M,6,Corsi OAC,1546.58,0.293,5.86
+9002622,M,6,Corsi OAC,1444.5,0.274,5.47
+0076883,M,5,Jefferson OAC,104.03,0.02,0.39
+0072246,M,5,Jefferson OAC,86.08,0.016,0.33
+0078018,M,3,Lehman Village Senior Program (Social Club) OAC,1574.82,0.298,5.97
+0076887,M,5,Jefferson OAC,730.68,0.138,2.77
+0078305,M,6,Corsi OAC,1858.22,0.352,7.04
+9001916,M,4,Carver OAC,1120.77,0.212,4.25
+0078171,M,4,Carver OAC,1430.14,0.271,5.42
+0069721,M,14,125th St Library,1343.08,0.254,5.09
+0071502,M,16,Central Harlem SC Ctr Beatrice Lewis,6365.59,1.206,24.11
+0078848,M,16,Central Harlem SC Ctr Beatrice Lewis,4266.25,0.808,16.16
+0091512,M,16,Central Harlem SC Ctr Beatrice Lewis,4068.04,0.77,15.41
+0071500,Q,16,Central Harlem SC Ctr Beatrice Lewis,6054.26,1.147,22.93
+0104171,Q,12,Wagner Satellite OAC,829.87,0.157,3.14
+0100634,M,12,Wagner Satellite OAC,730.56,0.138,2.77
+9032912,M,1,Gaylord White OAC,8405.17,1.592,31.84
+0023617,M,4,Carver OAC,1730.78,0.328,6.56
+0023667,M,4,Carver OAC,1489.44,0.282,5.64
+0078054,M,3,Lehman Village Senior Program (Social Club) OAC,820.35,0.155,3.11
+9002023,M,4,Carver OAC,1806.05,0.342,6.84
+0042111,M,5,Jefferson OAC,1332.6,0.252,5.05
+9002387,M,3,Lehman Village Senior Program (Social Club) OAC,1222.44,0.232,4.63
+9002930,M,6,Corsi OAC,576.23,0.109,2.18
+9002962,M,6,Corsi OAC,423.64,0.08,1.6
+0042547,M,16,Central Harlem SC Ctr Beatrice Lewis,615.49,0.117,2.33
+9002520,M,1,Gaylord White OAC,1039.89,0.197,3.94
+9002547,M,6,Corsi OAC,1715.25,0.325,6.5
+0090139,Q,5,Jefferson OAC,1396.22,0.264,5.29
+0063714,Q,5,Jefferson OAC,1418.72,0.269,5.37
+0023747,M,1,Gaylord White OAC,2129.53,0.403,8.07
+9003578,M,12,Wagner Satellite OAC,1322.32,0.25,5.01
+0042433,M,10,Casabe Senior Houses aka East Harlem OAC,1464.54,0.277,5.55
+0091699,I,16,Central Harlem SC Ctr Beatrice Lewis,4782.99,0.906,18.12
+9002221,M,3,Lehman Village Senior Program (Social Club) OAC,427.23,0.081,1.62
+0084249,Q,1,Gaylord White OAC,2959.74,0.561,11.21
+0104172,Q,12,Wagner Satellite OAC,1025.35,0.194,3.88
+0104175,Q,12,Wagner Satellite OAC,1111.28,0.21,4.21
+9003344,M,16,Central Harlem SC Ctr Beatrice Lewis,4333.63,0.821,16.42
+0078540,M,14,125th St Library,7755.63,1.469,29.38
+0072245,M,5,Jefferson OAC,440.88,0.084,1.67
+0077364,M,5,Jefferson OAC,668.31,0.127,2.53
+0076885,M,5,Jefferson OAC,815.82,0.155,3.09
+0076888,M,5,Jefferson OAC,642.04,0.122,2.43
+0076882,M,5,Jefferson OAC,414.14,0.078,1.57
+0072244,M,5,Jefferson OAC,516.78,0.098,1.96
+0076884,M,5,Jefferson OAC,1069.51,0.203,4.05
+0076889,M,5,Jefferson OAC,895.65,0.17,3.39
+0077613,M,1,Gaylord White OAC,973.48,0.184,3.69
+0042014,M,5,Jefferson OAC,1293.84,0.245,4.9
+0072243,M,6,Corsi OAC,1344.39,0.255,5.09
+0076890,M,5,Jefferson OAC,847.53,0.161,3.21
+0075228,M,1,Gaylord White OAC,1799.34,0.341,6.82
+0076886,M,5,Jefferson OAC,760.04,0.144,2.88
+0042486,M,10,Casabe Senior Houses aka East Harlem OAC,233.27,0.044,0.88
+0023675,M,4,Carver OAC,1391.87,0.264,5.27
+0023818,M,1,Gaylord White OAC,1506.94,0.285,5.71
+9002375,M,1,Gaylord White OAC,1655.11,0.313,6.27
+9002379,M,1,Gaylord White OAC,1681.79,0.319,6.37
+9002388,M,1,Gaylord White OAC,1704.29,0.323,6.46
+9002395,M,1,Gaylord White OAC,1727.33,0.327,6.54
+9002403,M,1,Gaylord White OAC,1751.43,0.332,6.63
+9002406,M,1,Gaylord White OAC,1778.12,0.337,6.74
+9002417,M,1,Gaylord White OAC,1802.67,0.341,6.83
+9002423,M,1,Gaylord White OAC,1826.86,0.346,6.92
+9002432,M,1,Gaylord White OAC,1850.7,0.351,7.01
+9002238,M,1,Gaylord White OAC,2205.54,0.418,8.35
+9002252,M,1,Gaylord White OAC,2157.45,0.409,8.17
+9002272,M,1,Gaylord White OAC,2035.35,0.385,7.71
+9002150,M,3,Lehman Village Senior Program (Social Club) OAC,94.52,0.018,0.36
+9002076,M,3,Lehman Village Senior Program (Social Club) OAC,709.99,0.134,2.69
+9002077,M,3,Lehman Village Senior Program (Social Club) OAC,688.24,0.13,2.61
+9002084,M,3,Lehman Village Senior Program (Social Club) OAC,642.25,0.122,2.43
+9002135,M,3,Lehman Village Senior Program (Social Club) OAC,616.14,0.117,2.33
+9002175,M,3,Lehman Village Senior Program (Social Club) OAC,862.97,0.163,3.27
+9002236,M,3,Lehman Village Senior Program (Social Club) OAC,464.52,0.088,1.76
+9002381,M,3,Lehman Village Senior Program (Social Club) OAC,1802.69,0.341,6.83
+9002848,M,10,Casabe Senior Houses aka East Harlem OAC,1003.39,0.19,3.8
+9002858,M,10,Casabe Senior Houses aka East Harlem OAC,966.02,0.183,3.66
+9002862,M,10,Casabe Senior Houses aka East Harlem OAC,949.04,0.18,3.59
+9002809,M,10,Casabe Senior Houses aka East Harlem OAC,712.39,0.135,2.7
+9002756,M,10,Casabe Senior Houses aka East Harlem OAC,632.33,0.12,2.4
+9003179,M,6,Corsi OAC,486.66,0.092,1.84
+9003075,M,6,Corsi OAC,41.98,0.008,0.16
+FACILITY,6,6,Corsi OAC,20.6,0.004,0.08
+9002831,M,2,CBN Leonard Covello (ISC) Senior Program OAC,965.84,0.183,3.66
+9002835,M,2,CBN Leonard Covello (ISC) Senior Program OAC,994.57,0.188,3.77
+9002944,M,5,Jefferson OAC,873.25,0.165,3.31
+9002754,M,5,Jefferson OAC,1175.49,0.223,4.45
+9002763,M,5,Jefferson OAC,1165.72,0.221,4.42
+9002843,M,5,Jefferson OAC,1013.04,0.192,3.84
+9002798,M,5,Jefferson OAC,1081.49,0.205,4.1
+9002128,M,1,Gaylord White OAC,1507.43,0.285,5.71
+9002710,M,1,Gaylord White OAC,1526.67,0.289,5.78
+9002720,M,1,Gaylord White OAC,1551.31,0.294,5.88
+9002737,M,1,Gaylord White OAC,1574.7,0.298,5.96
+9002749,M,1,Gaylord White OAC,1598.87,0.303,6.06
+9002762,M,1,Gaylord White OAC,1624.3,0.308,6.15
+9002783,M,1,Gaylord White OAC,1676.05,0.317,6.35
+9002806,M,1,Gaylord White OAC,1728.43,0.327,6.55
+9002814,M,1,Gaylord White OAC,1752.33,0.332,6.64
+9002828,M,1,Gaylord White OAC,1781.38,0.337,6.75
+9002842,M,1,Gaylord White OAC,1835.09,0.348,6.95
+9002857,M,1,Gaylord White OAC,1883.59,0.357,7.13
+9002865,M,1,Gaylord White OAC,1909.3,0.362,7.23
+9002878,M,1,Gaylord White OAC,1954.14,0.37,7.4
+9002915,M,1,Gaylord White OAC,2056.22,0.389,7.79
+9002700,M,1,Gaylord White OAC,1509.6,0.286,5.72
+9002801,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1554.23,0.294,5.89
+9002578,M,1,Gaylord White OAC,1764.5,0.334,6.68
+9002583,M,1,Gaylord White OAC,1789.54,0.339,6.78
+9002594,M,1,Gaylord White OAC,1811.81,0.343,6.86
+9002609,M,1,Gaylord White OAC,1908.17,0.361,7.23
+9002613,M,1,Gaylord White OAC,1929.93,0.366,7.31
+9002620,M,1,Gaylord White OAC,1980.1,0.375,7.5
+9002633,M,1,Gaylord White OAC,2005.47,0.38,7.6
+9002645,M,1,Gaylord White OAC,2029.05,0.384,7.69
+9002683,M,1,Gaylord White OAC,2151.8,0.408,8.15
+9002712,M,1,Gaylord White OAC,2228.46,0.422,8.44
+9002722,M,1,Gaylord White OAC,2250.05,0.426,8.52
+9002752,M,1,Gaylord White OAC,2303.27,0.436,8.72
+9003607,M,12,Wagner Satellite OAC,65.9,0.012,0.25
+9003584,M,12,Wagner Satellite OAC,156.67,0.03,0.59
+9003586,M,12,Wagner Satellite OAC,134.49,0.025,0.51
+9003588,M,12,Wagner Satellite OAC,113.12,0.021,0.43
+9003593,M,12,Wagner Satellite OAC,74.59,0.014,0.28
+9003598,M,12,Wagner Satellite OAC,49.4,0.009,0.19
+FACILITY,12,12,Wagner Satellite OAC,21.02,0.004,0.08
+9003602,M,12,Wagner Satellite OAC,38.27,0.007,0.14
+9003614,M,12,Wagner Satellite OAC,207.25,0.039,0.79
+9003616,M,12,Wagner Satellite OAC,227.79,0.043,0.86
+9003533,M,12,Wagner Satellite OAC,802.9,0.152,3.04
+9003537,M,12,Wagner Satellite OAC,838.57,0.159,3.18
+9003545,M,12,Wagner Satellite OAC,896.51,0.17,3.4
+9003554,M,12,Wagner Satellite OAC,933.43,0.177,3.54
+9003559,M,12,Wagner Satellite OAC,969.11,0.184,3.67
+9003562,M,12,Wagner Satellite OAC,1006.16,0.191,3.81
+9003564,M,12,Wagner Satellite OAC,1055.8,0.2,4.0
+9003565,M,12,Wagner Satellite OAC,1088.99,0.206,4.12
+9003568,M,12,Wagner Satellite OAC,1139.36,0.216,4.32
+9003570,M,12,Wagner Satellite OAC,1169.74,0.222,4.43
+9003572,M,12,Wagner Satellite OAC,1217.03,0.23,4.61
+9003573,M,12,Wagner Satellite OAC,1246.34,0.236,4.72
+9003576,M,12,Wagner Satellite OAC,1286.58,0.244,4.87
+9003627,M,12,Wagner Satellite OAC,1057.26,0.2,4.0
+9003629,M,12,Wagner Satellite OAC,891.44,0.169,3.38
+9003632,M,12,Wagner Satellite OAC,848.75,0.161,3.21
+9003633,M,12,Wagner Satellite OAC,733.98,0.139,2.78
+9003634,M,12,Wagner Satellite OAC,713.25,0.135,2.7
+9003637,M,12,Wagner Satellite OAC,852.61,0.161,3.23
+9003638,M,12,Wagner Satellite OAC,907.54,0.172,3.44
+9003639,M,12,Wagner Satellite OAC,884.9,0.168,3.35
+9003640,M,12,Wagner Satellite OAC,818.45,0.155,3.1
+9003528,M,14,125th St Library,1164.71,0.221,4.41
+9003534,M,14,125th St Library,1192.38,0.226,4.52
+9003544,M,14,125th St Library,1220.65,0.231,4.62
+9003605,M,12,Wagner Satellite OAC,1533.49,0.29,5.81
+9003608,M,12,Wagner Satellite OAC,1548.58,0.293,5.87
+9003611,M,12,Wagner Satellite OAC,1468.47,0.278,5.56
+9003613,M,12,Wagner Satellite OAC,1442.72,0.273,5.46
+9003618,M,12,Wagner Satellite OAC,1356.3,0.257,5.14
+9003117,M,16,Central Harlem SC Ctr Beatrice Lewis,3132.07,0.593,11.86
+9003123,M,16,Central Harlem SC Ctr Beatrice Lewis,3163.02,0.599,11.98
+9003140,M,16,Central Harlem SC Ctr Beatrice Lewis,3250.01,0.616,12.31
+9003157,M,16,Central Harlem SC Ctr Beatrice Lewis,3310.16,0.627,12.54
+9003178,M,16,Central Harlem SC Ctr Beatrice Lewis,3392.06,0.642,12.85
+9003183,M,16,Central Harlem SC Ctr Beatrice Lewis,3419.53,0.648,12.95
+9003189,M,16,Central Harlem SC Ctr Beatrice Lewis,3448.24,0.653,13.06
+9003201,M,16,Central Harlem SC Ctr Beatrice Lewis,3522.68,0.667,13.34
+9003208,M,16,Central Harlem SC Ctr Beatrice Lewis,3553.0,0.673,13.46
+9003219,M,16,Central Harlem SC Ctr Beatrice Lewis,3602.22,0.682,13.64
+9003226,M,16,Central Harlem SC Ctr Beatrice Lewis,3648.7,0.691,13.82
+9003242,M,16,Central Harlem SC Ctr Beatrice Lewis,3737.43,0.708,14.16
+9003248,M,16,Central Harlem SC Ctr Beatrice Lewis,3762.03,0.713,14.25
+9003253,M,16,Central Harlem SC Ctr Beatrice Lewis,3787.88,0.717,14.35
+9003261,M,16,Central Harlem SC Ctr Beatrice Lewis,3811.87,0.722,14.44
+9002911,M,16,Central Harlem SC Ctr Beatrice Lewis,3765.47,0.713,14.26
+9002925,M,16,Central Harlem SC Ctr Beatrice Lewis,3826.14,0.725,14.49
+9011628,M,16,Central Harlem SC Ctr Beatrice Lewis,3968.69,0.752,15.03
+9002976,M,16,Central Harlem SC Ctr Beatrice Lewis,4013.3,0.76,15.2
+9002997,M,16,Central Harlem SC Ctr Beatrice Lewis,4072.39,0.771,15.43
+9002126,M,3,Lehman Village Senior Program (Social Club) OAC,1134.57,0.215,4.3
+9002131,M,3,Lehman Village Senior Program (Social Club) OAC,1164.58,0.221,4.41
+9002136,M,3,Lehman Village Senior Program (Social Club) OAC,1194.69,0.226,4.53
+9002141,M,3,Lehman Village Senior Program (Social Club) OAC,1223.11,0.232,4.63
+9002151,M,3,Lehman Village Senior Program (Social Club) OAC,1339.84,0.254,5.08
+9011619,M,3,Lehman Village Senior Program (Social Club) OAC,1357.06,0.257,5.14
+9002156,M,3,Lehman Village Senior Program (Social Club) OAC,1391.0,0.263,5.27
+9002159,M,3,Lehman Village Senior Program (Social Club) OAC,1417.6,0.268,5.37
+9002169,M,3,Lehman Village Senior Program (Social Club) OAC,1583.47,0.3,6.0
+9002173,M,3,Lehman Village Senior Program (Social Club) OAC,1608.56,0.305,6.09
+9002176,M,3,Lehman Village Senior Program (Social Club) OAC,1636.12,0.31,6.2
+9002418,M,3,Lehman Village Senior Program (Social Club) OAC,1728.69,0.327,6.55
+9002312,M,3,Lehman Village Senior Program (Social Club) OAC,984.42,0.186,3.73
+9002393,M,3,Lehman Village Senior Program (Social Club) OAC,1186.66,0.225,4.49
+9002336,M,3,Lehman Village Senior Program (Social Club) OAC,846.97,0.16,3.21
+9003136,M,16,Central Harlem SC Ctr Beatrice Lewis,1389.91,0.263,5.26
+9003196,M,16,Central Harlem SC Ctr Beatrice Lewis,1655.82,0.314,6.27
+0023724,M,1,Gaylord White OAC,1865.85,0.353,7.07
+9002118,M,1,Gaylord White OAC,1829.29,0.346,6.93
+9002123,M,1,Gaylord White OAC,1806.31,0.342,6.84
+9002125,M,1,Gaylord White OAC,1785.18,0.338,6.76
+9002092,M,1,Gaylord White OAC,1961.47,0.371,7.43
+9002013,M,4,Carver OAC,1876.92,0.355,7.11
+9002017,M,4,Carver OAC,1845.21,0.349,6.99
+9002021,M,4,Carver OAC,1826.05,0.346,6.92
+0078437,M,4,Carver OAC,2399.57,0.454,9.09
+9001947,M,4,Carver OAC,2286.82,0.433,8.66
+0078670,M,4,Carver OAC,2137.22,0.405,8.1
+9001959,M,4,Carver OAC,2105.69,0.399,7.98
+9002386,M,1,Gaylord White OAC,1290.45,0.244,4.89
+9002400,M,1,Gaylord White OAC,1338.41,0.253,5.07
+9002454,M,1,Gaylord White OAC,1559.48,0.295,5.91
+9002419,M,1,Gaylord White OAC,1013.04,0.192,3.84
+9002430,M,1,Gaylord White OAC,1036.24,0.196,3.93
+9002439,M,1,Gaylord White OAC,1082.71,0.205,4.1
+9002443,M,1,Gaylord White OAC,1104.12,0.209,4.18
+9002447,M,1,Gaylord White OAC,1126.48,0.213,4.27
+9002451,M,1,Gaylord White OAC,1151.11,0.218,4.36
+9002470,M,1,Gaylord White OAC,1215.19,0.23,4.6
+9002473,M,1,Gaylord White OAC,1237.95,0.234,4.69
+9002513,M,1,Gaylord White OAC,1429.76,0.271,5.42
+9002480,M,1,Gaylord White OAC,860.88,0.163,3.26
+9002484,M,1,Gaylord White OAC,890.98,0.169,3.37
+9002490,M,1,Gaylord White OAC,910.25,0.172,3.45
+9002499,M,1,Gaylord White OAC,947.28,0.179,3.59
+9002504,M,1,Gaylord White OAC,966.04,0.183,3.66
+9002508,M,1,Gaylord White OAC,985.04,0.187,3.73
+9002511,M,1,Gaylord White OAC,1006.42,0.191,3.81
+9002117,M,1,Gaylord White OAC,2247.91,0.426,8.51
+9002101,M,1,Gaylord White OAC,1990.73,0.377,7.54
+9002155,M,1,Gaylord White OAC,1636.88,0.31,6.2
+9002160,M,1,Gaylord White OAC,1657.68,0.314,6.28
+9002162,M,1,Gaylord White OAC,1723.43,0.326,6.53
+9002165,M,1,Gaylord White OAC,1738.38,0.329,6.58
+9001944,M,4,Carver OAC,150.96,0.029,0.57
+9001957,M,4,Carver OAC,25.98,0.005,0.1
+FACILITY,4,4,Carver OAC,20.98,0.004,0.08
+9001963,M,4,Carver OAC,37.76,0.007,0.14
+9001976,M,4,Carver OAC,122.72,0.023,0.46
+9001999,M,4,Carver OAC,807.41,0.153,3.06
+9002001,M,4,Carver OAC,823.89,0.156,3.12
+9002006,M,4,Carver OAC,840.59,0.159,3.18
+9002040,M,4,Carver OAC,965.87,0.183,3.66
+9002488,M,1,Gaylord White OAC,525.98,0.1,1.99
+9002338,M,1,Gaylord White OAC,153.79,0.029,0.58
+9002350,M,1,Gaylord White OAC,118.05,0.022,0.45
+FACILITY,1,1,Gaylord White OAC,20.99,0.004,0.08
+9002380,M,1,Gaylord White OAC,68.59,0.013,0.26
+9002394,M,1,Gaylord White OAC,101.82,0.019,0.39
+9002413,M,1,Gaylord White OAC,171.24,0.032,0.65
+9002287,M,1,Gaylord White OAC,497.69,0.094,1.89
+9002233,M,1,Gaylord White OAC,762.41,0.144,2.89
+9002265,M,1,Gaylord White OAC,919.18,0.174,3.48
+9002276,M,1,Gaylord White OAC,948.1,0.18,3.59
+9002303,M,1,Gaylord White OAC,994.19,0.188,3.77
+9002329,M,1,Gaylord White OAC,1119.56,0.212,4.24
+9002422,M,1,Gaylord White OAC,929.89,0.176,3.52
+9002459,M,1,Gaylord White OAC,647.89,0.123,2.45
+9002213,M,3,Lehman Village Senior Program (Social Club) OAC,663.89,0.126,2.51
+9002228,M,3,Lehman Village Senior Program (Social Club) OAC,730.35,0.138,2.77
+9002234,M,3,Lehman Village Senior Program (Social Club) OAC,760.69,0.144,2.88
+9011621,M,3,Lehman Village Senior Program (Social Club) OAC,846.58,0.16,3.21
+9002285,M,3,Lehman Village Senior Program (Social Club) OAC,999.03,0.189,3.78
+9002322,M,3,Lehman Village Senior Program (Social Club) OAC,1341.88,0.254,5.08
+9002325,M,3,Lehman Village Senior Program (Social Club) OAC,1365.75,0.259,5.17
+9002310,M,3,Lehman Village Senior Program (Social Club) OAC,1256.63,0.238,4.76
+9002313,M,3,Lehman Village Senior Program (Social Club) OAC,1281.79,0.243,4.86
+9002317,M,3,Lehman Village Senior Program (Social Club) OAC,1306.57,0.247,4.95
+9002481,M,3,Lehman Village Senior Program (Social Club) OAC,1694.22,0.321,6.42
+9002483,M,3,Lehman Village Senior Program (Social Club) OAC,1721.26,0.326,6.52
+9002487,M,3,Lehman Village Senior Program (Social Club) OAC,1748.29,0.331,6.62
+9002496,M,3,Lehman Village Senior Program (Social Club) OAC,1807.87,0.342,6.85
+9002501,M,3,Lehman Village Senior Program (Social Club) OAC,1833.23,0.347,6.94
+9011627,M,3,Lehman Village Senior Program (Social Club) OAC,1887.17,0.357,7.15
+9002510,M,3,Lehman Village Senior Program (Social Club) OAC,1909.8,0.362,7.23
+9002512,M,3,Lehman Village Senior Program (Social Club) OAC,1936.24,0.367,7.33
+9002515,M,3,Lehman Village Senior Program (Social Club) OAC,1964.35,0.372,7.44
+9002519,M,3,Lehman Village Senior Program (Social Club) OAC,1989.23,0.377,7.53
+9002522,M,6,Corsi OAC,1996.01,0.378,7.56
+9002526,M,6,Corsi OAC,1962.18,0.372,7.43
+9002532,M,6,Corsi OAC,1936.34,0.367,7.33
+9002534,M,6,Corsi OAC,1909.78,0.362,7.23
+9002535,M,6,Corsi OAC,1881.77,0.356,7.13
+9002537,M,6,Corsi OAC,1854.74,0.351,7.03
+9002544,M,6,Corsi OAC,1745.53,0.331,6.61
+9002516,M,3,Lehman Village Senior Program (Social Club) OAC,1824.91,0.346,6.91
+9002528,M,3,Lehman Village Senior Program (Social Club) OAC,1864.12,0.353,7.06
+9002541,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1826.11,0.346,6.92
+9002585,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1701.38,0.322,6.44
+9002611,M,6,Corsi OAC,1576.08,0.298,5.97
+9002629,M,6,Corsi OAC,1411.27,0.267,5.35
+9002640,M,6,Corsi OAC,1375.35,0.26,5.21
+9002656,M,6,Corsi OAC,1303.71,0.247,4.94
+9002662,M,6,Corsi OAC,1272.35,0.241,4.82
+9002666,M,6,Corsi OAC,1216.96,0.23,4.61
+9002728,M,6,Corsi OAC,1009.28,0.191,3.82
+9002746,M,6,Corsi OAC,982.66,0.186,3.72
+9002790,M,6,Corsi OAC,887.59,0.168,3.36
+9002812,M,6,Corsi OAC,829.43,0.157,3.14
+9002850,M,6,Corsi OAC,714.44,0.135,2.71
+9002882,M,6,Corsi OAC,777.37,0.147,2.94
+9002889,M,6,Corsi OAC,753.1,0.143,2.85
+9002901,M,6,Corsi OAC,711.31,0.135,2.69
+9002922,M,6,Corsi OAC,599.73,0.114,2.27
+9002974,M,6,Corsi OAC,400.68,0.076,1.52
+9002902,M,5,Jefferson OAC,863.81,0.164,3.27
+9002926,M,5,Jefferson OAC,798.79,0.151,3.03
+9002987,M,5,Jefferson OAC,680.73,0.129,2.58
+9003008,M,6,Corsi OAC,411.16,0.078,1.56
+9003018,M,6,Corsi OAC,438.06,0.083,1.66
+9003038,M,6,Corsi OAC,493.14,0.093,1.87
+9003056,M,6,Corsi OAC,523.48,0.099,1.98
+9003084,M,6,Corsi OAC,594.95,0.113,2.25
+9003108,M,6,Corsi OAC,655.04,0.124,2.48
+9003150,M,6,Corsi OAC,757.45,0.143,2.87
+9003141,M,5,Jefferson OAC,300.73,0.057,1.14
+9003182,M,5,Jefferson OAC,143.84,0.027,0.54
+9003199,M,5,Jefferson OAC,46.42,0.009,0.18
+9003203,M,5,Jefferson OAC,23.42,0.004,0.09
+FACILITY,5,5,Jefferson OAC,20.87,0.004,0.08
+9003212,M,5,Jefferson OAC,52.58,0.01,0.2
+9003221,M,5,Jefferson OAC,98.1,0.019,0.37
+9003251,M,5,Jefferson OAC,269.02,0.051,1.02
+9003291,M,5,Jefferson OAC,428.88,0.081,1.62
+9002894,M,5,Jefferson OAC,788.58,0.149,2.99
+9002591,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1587.38,0.301,6.01
+9003309,M,16,Central Harlem SC Ctr Beatrice Lewis,3639.15,0.689,13.78
+9002271,M,3,Lehman Village Senior Program (Social Club) OAC,827.37,0.157,3.13
+9002341,M,3,Lehman Village Senior Program (Social Club) OAC,1412.07,0.267,5.35
+9002348,M,3,Lehman Village Senior Program (Social Club) OAC,1384.36,0.262,5.24
+9002351,M,3,Lehman Village Senior Program (Social Club) OAC,1365.58,0.259,5.17
+9001904,M,4,Carver OAC,1003.34,0.19,3.8
+9001907,M,4,Carver OAC,1020.4,0.193,3.87
+9001914,M,4,Carver OAC,1102.24,0.209,4.18
+9001903,M,4,Carver OAC,888.09,0.168,3.36
+9001906,M,4,Carver OAC,853.8,0.162,3.23
+9001915,M,4,Carver OAC,674.77,0.128,2.56
+9001925,M,4,Carver OAC,412.77,0.078,1.56
+9001928,M,4,Carver OAC,385.85,0.073,1.46
+9001930,M,4,Carver OAC,361.02,0.068,1.37
+9001932,M,4,Carver OAC,311.83,0.059,1.18
+9002177,M,1,Gaylord White OAC,1250.34,0.237,4.74
+9002358,M,1,Gaylord White OAC,1397.69,0.265,5.29
+9002068,M,3,Lehman Village Senior Program (Social Club) OAC,1142.82,0.216,4.33
+9002072,M,3,Lehman Village Senior Program (Social Club) OAC,1166.76,0.221,4.42
+9002089,M,3,Lehman Village Senior Program (Social Club) OAC,1266.1,0.24,4.8
+9001994,M,4,Carver OAC,818.41,0.155,3.1
+9002029,M,3,Lehman Village Senior Program (Social Club) OAC,1126.59,0.213,4.27
+9002517,M,6,Corsi OAC,1823.36,0.345,6.91
+9002431,M,3,Lehman Village Senior Program (Social Club) OAC,1433.76,0.272,5.43
+9002576,M,10,Casabe Senior Houses aka East Harlem OAC,2156.56,0.408,8.17
+9002581,M,10,Casabe Senior Houses aka East Harlem OAC,2137.52,0.405,8.1
+0042064,M,5,Jefferson OAC,2020.49,0.383,7.65
+9002263,M,3,Lehman Village Senior Program (Social Club) OAC,883.44,0.167,3.35
+0042105,M,1,Gaylord White OAC,11714.68,2.219,44.37
+0042106,M,1,Gaylord White OAC,11561.93,2.19,43.8
+9032482,M,1,Gaylord White OAC,4277.6,0.81,16.2
+0084116,M,1,Gaylord White OAC,10119.62,1.917,38.33
+0042146,M,1,Gaylord White OAC,10091.69,1.911,38.23
+9027338,M,1,Gaylord White OAC,2412.28,0.457,9.14
+9027340,M,1,Gaylord White OAC,2617.63,0.496,9.92
+9027344,M,1,Gaylord White OAC,2599.59,0.492,9.85
+9027346,M,1,Gaylord White OAC,2383.49,0.451,9.03
+9027347,M,1,Gaylord White OAC,2267.48,0.429,8.59
+9027349,M,1,Gaylord White OAC,2161.75,0.409,8.19
+9027350,M,1,Gaylord White OAC,1294.78,0.245,4.9
+9027353,M,1,Gaylord White OAC,1392.75,0.264,5.28
+9027354,M,1,Gaylord White OAC,1444.72,0.274,5.47
+9027355,M,1,Gaylord White OAC,1413.61,0.268,5.35
+9027356,M,1,Gaylord White OAC,1358.21,0.257,5.14
+9027357,M,1,Gaylord White OAC,1271.96,0.241,4.82
+9027358,M,1,Gaylord White OAC,1304.48,0.247,4.94
+9027360,M,1,Gaylord White OAC,1358.87,0.257,5.15
+9027361,M,1,Gaylord White OAC,1126.44,0.213,4.27
+9027385,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1256.41,0.238,4.76
+9027386,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1202.75,0.228,4.56
+9027387,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1071.41,0.203,4.06
+9027388,M,1,Gaylord White OAC,1145.98,0.217,4.34
+9027390,M,2,CBN Leonard Covello (ISC) Senior Program OAC,724.55,0.137,2.74
+9027392,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1263.48,0.239,4.79
+9027393,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1151.12,0.218,4.36
+9027395,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1131.45,0.214,4.29
+9027396,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1078.81,0.204,4.09
+9027397,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1051.89,0.199,3.98
+9027399,M,2,CBN Leonard Covello (ISC) Senior Program OAC,974.49,0.185,3.69
+9027405,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1068.8,0.202,4.05
+9027406,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1186.2,0.225,4.49
+9027407,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1227.84,0.233,4.65
+9027408,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1252.95,0.237,4.75
+9027409,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1360.12,0.258,5.15
+9027410,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1250.05,0.237,4.74
+9027411,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1526.65,0.289,5.78
+9011624,M,3,Lehman Village Senior Program (Social Club) OAC,2214.77,0.419,8.39
+9027526,M,3,Lehman Village Senior Program (Social Club) OAC,2008.24,0.38,7.61
+9027564,M,3,Lehman Village Senior Program (Social Club) OAC,1436.86,0.272,5.44
+9027565,M,3,Lehman Village Senior Program (Social Club) OAC,1538.31,0.291,5.83
+9027566,M,3,Lehman Village Senior Program (Social Club) OAC,1658.07,0.314,6.28
+9027571,M,3,Lehman Village Senior Program (Social Club) OAC,1690.49,0.32,6.4
+9027579,M,3,Lehman Village Senior Program (Social Club) OAC,1017.73,0.193,3.86
+9027580,M,3,Lehman Village Senior Program (Social Club) OAC,1219.65,0.231,4.62
+9027582,M,3,Lehman Village Senior Program (Social Club) OAC,1274.54,0.241,4.83
+9027611,M,12,Wagner Satellite OAC,824.14,0.156,3.12
+9027621,M,12,Wagner Satellite OAC,589.48,0.112,2.23
+9027622,M,12,Wagner Satellite OAC,463.12,0.088,1.75
+9027623,M,12,Wagner Satellite OAC,371.69,0.07,1.41
+9027624,M,12,Wagner Satellite OAC,273.81,0.052,1.04
+9027626,M,12,Wagner Satellite OAC,514.26,0.097,1.95
+9027627,M,12,Wagner Satellite OAC,645.59,0.122,2.45
+9027628,M,12,Wagner Satellite OAC,743.67,0.141,2.82
+9027630,M,12,Wagner Satellite OAC,399.69,0.076,1.51
+9027631,M,12,Wagner Satellite OAC,560.27,0.106,2.12
+9027633,M,12,Wagner Satellite OAC,654.14,0.124,2.48
+9027689,M,16,Central Harlem SC Ctr Beatrice Lewis,4540.05,0.86,17.2
+9027690,M,16,Central Harlem SC Ctr Beatrice Lewis,4715.96,0.893,17.86
+9027691,M,16,Central Harlem SC Ctr Beatrice Lewis,4764.33,0.902,18.05
+9027692,M,16,Central Harlem SC Ctr Beatrice Lewis,4868.9,0.922,18.44
+9027693,M,16,Central Harlem SC Ctr Beatrice Lewis,4966.54,0.941,18.81
+9027695,M,16,Central Harlem SC Ctr Beatrice Lewis,5045.88,0.956,19.11
+9027696,M,16,Central Harlem SC Ctr Beatrice Lewis,4224.27,0.8,16.0
+9028044,M,4,Carver OAC,2663.65,0.504,10.09
+9002274,M,1,Gaylord White OAC,1499.22,0.284,5.68
+9028121,M,16,Central Harlem SC Ctr Beatrice Lewis,5311.29,1.006,20.12
+9028122,M,16,Central Harlem SC Ctr Beatrice Lewis,5044.27,0.955,19.11
+9028123,M,16,Central Harlem SC Ctr Beatrice Lewis,4945.05,0.937,18.73
+9028125,M,16,Central Harlem SC Ctr Beatrice Lewis,4866.5,0.922,18.43
+9002373,M,3,Lehman Village Senior Program (Social Club) OAC,1409.22,0.267,5.34
+9028798,M,3,Lehman Village Senior Program (Social Club) OAC,1285.01,0.243,4.87
+9028799,M,3,Lehman Village Senior Program (Social Club) OAC,1208.4,0.229,4.58
+9028801,M,3,Lehman Village Senior Program (Social Club) OAC,1061.88,0.201,4.02
+9002383,M,3,Lehman Village Senior Program (Social Club) OAC,1450.8,0.275,5.5
+9028806,M,3,Lehman Village Senior Program (Social Club) OAC,2130.13,0.403,8.07
+9028807,M,3,Lehman Village Senior Program (Social Club) OAC,2184.19,0.414,8.27
+9028808,M,3,Lehman Village Senior Program (Social Club) OAC,2266.34,0.429,8.58
+9028809,M,3,Lehman Village Senior Program (Social Club) OAC,2421.52,0.459,9.17
+9028810,M,3,Lehman Village Senior Program (Social Club) OAC,2541.93,0.481,9.63
+9029282,M,10,Casabe Senior Houses aka East Harlem OAC,1991.44,0.377,7.54
+0024267,M,10,Casabe Senior Houses aka East Harlem OAC,1899.14,0.36,7.19
+9029355,M,1,Gaylord White OAC,2731.99,0.517,10.35
+9014946,M,1,Gaylord White OAC,2100.74,0.398,7.96
+9029356,M,1,Gaylord White OAC,1902.68,0.36,7.21
+9029357,M,1,Gaylord White OAC,1846.9,0.35,7.0
+9029523,M,1,Gaylord White OAC,2871.45,0.544,10.88
+9029524,M,1,Gaylord White OAC,2623.08,0.497,9.94
+9031778,M,16,Central Harlem SC Ctr Beatrice Lewis,5118.85,0.969,19.39
+9031777,M,16,Central Harlem SC Ctr Beatrice Lewis,5343.43,1.012,20.24
+9031782,M,16,Central Harlem SC Ctr Beatrice Lewis,5654.6,1.071,21.42
+9031783,M,16,Central Harlem SC Ctr Beatrice Lewis,5434.87,1.029,20.59
+9031780,M,16,Central Harlem SC Ctr Beatrice Lewis,5887.95,1.115,22.3
+9031786,M,16,Central Harlem SC Ctr Beatrice Lewis,5963.53,1.129,22.59
+9031787,M,16,Central Harlem SC Ctr Beatrice Lewis,6449.86,1.222,24.43
+9031788,M,16,Central Harlem SC Ctr Beatrice Lewis,6390.96,1.21,24.21
+9031789,M,16,Central Harlem SC Ctr Beatrice Lewis,6508.13,1.233,24.65
+9031793,M,16,Central Harlem SC Ctr Beatrice Lewis,4218.81,0.799,15.98
+9031794,M,16,Central Harlem SC Ctr Beatrice Lewis,4243.87,0.804,16.08
+0108055,M,16,Central Harlem SC Ctr Beatrice Lewis,4275.91,0.81,16.2
+0108054,M,16,Central Harlem SC Ctr Beatrice Lewis,4297.88,0.814,16.28
+0108053,M,16,Central Harlem SC Ctr Beatrice Lewis,4326.94,0.819,16.39
+9031795,M,16,Central Harlem SC Ctr Beatrice Lewis,4596.81,0.871,17.41
+9031796,M,16,Central Harlem SC Ctr Beatrice Lewis,4649.69,0.881,17.61
+9031797,M,16,Central Harlem SC Ctr Beatrice Lewis,4866.1,0.922,18.43
+9031798,M,16,Central Harlem SC Ctr Beatrice Lewis,5063.19,0.959,19.18
+9031799,M,16,Central Harlem SC Ctr Beatrice Lewis,5090.19,0.964,19.28
+9031800,M,16,Central Harlem SC Ctr Beatrice Lewis,5113.4,0.968,19.37
+9031801,M,16,Central Harlem SC Ctr Beatrice Lewis,5128.2,0.971,19.42
+9031802,M,16,Central Harlem SC Ctr Beatrice Lewis,5351.99,1.014,20.27
+9031803,M,1,Gaylord White OAC,5111.45,0.968,19.36
+9031804,M,1,Gaylord White OAC,4904.92,0.929,18.58
+9031806,M,1,Gaylord White OAC,4307.38,0.816,16.32
+9031807,M,1,Gaylord White OAC,4238.7,0.803,16.06
+9031808,M,1,Gaylord White OAC,3757.88,0.712,14.23
+9031809,M,1,Gaylord White OAC,3477.9,0.659,13.17
+9031812,M,5,Jefferson OAC,1928.7,0.365,7.31
+9031813,M,5,Jefferson OAC,1707.53,0.323,6.47
+9031816,M,5,Jefferson OAC,2480.76,0.47,9.4
+9031817,M,12,Wagner Satellite OAC,2501.36,0.474,9.47
+9031825,M,1,Gaylord White OAC,2677.6,0.507,10.14
+9031824,M,1,Gaylord White OAC,2635.03,0.499,9.98
+9038225,M,16,Central Harlem SC Ctr Beatrice Lewis,3947.1,0.748,14.95
+9031841,M,16,Central Harlem SC Ctr Beatrice Lewis,3926.11,0.744,14.87
+9031842,Q,16,Central Harlem SC Ctr Beatrice Lewis,4710.63,0.892,17.84
+9031843,Q,16,Central Harlem SC Ctr Beatrice Lewis,4734.46,0.897,17.93
+9031844,Q,16,Central Harlem SC Ctr Beatrice Lewis,4760.9,0.902,18.03
+9031851,Q,16,Central Harlem SC Ctr Beatrice Lewis,5677.87,1.075,21.51
+9031851,M,16,Central Harlem SC Ctr Beatrice Lewis,4831.97,0.915,18.3
+9031852,Q,16,Central Harlem SC Ctr Beatrice Lewis,5743.89,1.088,21.76
+9031853,Q,16,Central Harlem SC Ctr Beatrice Lewis,5765.01,1.092,21.84
+9031865,M,16,Central Harlem SC Ctr Beatrice Lewis,5428.59,1.028,20.56
+9031866,M,16,Central Harlem SC Ctr Beatrice Lewis,5416.19,1.026,20.52
+9031867,M,16,Central Harlem SC Ctr Beatrice Lewis,5395.82,1.022,20.44
+9031868,M,16,Central Harlem SC Ctr Beatrice Lewis,5372.52,1.018,20.35
+9031869,M,16,Central Harlem SC Ctr Beatrice Lewis,5892.97,1.116,22.32
+9031865,Q,16,Central Harlem SC Ctr Beatrice Lewis,4792.81,0.908,18.15
+9031869,Q,16,Central Harlem SC Ctr Beatrice Lewis,4829.47,0.915,18.29
+9031870,M,16,Central Harlem SC Ctr Beatrice Lewis,5905.86,1.119,22.37
+9031871,M,16,Central Harlem SC Ctr Beatrice Lewis,5923.85,1.122,22.44
+9031872,M,16,Central Harlem SC Ctr Beatrice Lewis,5944.35,1.126,22.52
+9031890,Q,16,Central Harlem SC Ctr Beatrice Lewis,5781.95,1.095,21.9
+9031802,Q,16,Central Harlem SC Ctr Beatrice Lewis,5810.56,1.1,22.01
+9031786,Q,16,Central Harlem SC Ctr Beatrice Lewis,5842.81,1.107,22.13
+9031893,Q,16,Central Harlem SC Ctr Beatrice Lewis,5899.91,1.117,22.35
+9032195,M,16,Central Harlem SC Ctr Beatrice Lewis,763.55,0.145,2.89
+9037472,M,16,Central Harlem SC Ctr Beatrice Lewis,653.63,0.124,2.48
+9032197,O,16,Central Harlem SC Ctr Beatrice Lewis,1174.2,0.222,4.45
+9032198,Q,16,Central Harlem SC Ctr Beatrice Lewis,1345.44,0.255,5.1
+9032199,Q,16,Central Harlem SC Ctr Beatrice Lewis,1364.89,0.259,5.17
+9032210,M,16,Central Harlem SC Ctr Beatrice Lewis,1335.29,0.253,5.06
+9032212,M,16,Central Harlem SC Ctr Beatrice Lewis,1464.93,0.277,5.55
+9032213,M,16,Central Harlem SC Ctr Beatrice Lewis,1691.36,0.32,6.41
+9032214,Q,16,Central Harlem SC Ctr Beatrice Lewis,1854.93,0.351,7.03
+9032215,Q,16,Central Harlem SC Ctr Beatrice Lewis,1881.05,0.356,7.13
+9032224,M,14,125th St Library,1409.23,0.267,5.34
+0078838,Q,14,125th St Library,1739.02,0.329,6.59
+0042669,Q,14,125th St Library,1770.79,0.335,6.71
+9032244,M,14,125th St Library,1358.74,0.257,5.15
+9032246,U,14,125th St Library,6669.78,1.263,25.26
+9032241,U,14,125th St Library,6746.03,1.278,25.55
+9032247,U,14,125th St Library,5967.08,1.13,22.6
+9032249,U,14,125th St Library,5689.33,1.078,21.55
+9032248,U,14,125th St Library,5739.46,1.087,21.74
+9032250,U,14,125th St Library,5440.57,1.03,20.61
+9032251,Q,14,125th St Library,5215.17,0.988,19.75
+9032253,M,14,125th St Library,1416.11,0.268,5.36
+9032253,Q,14,125th St Library,1675.99,0.317,6.35
+9032254,Q,14,125th St Library,1752.23,0.332,6.64
+9032256,Q,14,125th St Library,1790.1,0.339,6.78
+9032257,U,14,125th St Library,2032.8,0.385,7.7
+9032258,U,14,125th St Library,2083.53,0.395,7.89
+9032259,U,14,125th St Library,2112.07,0.4,8.0
+9032260,U,14,125th St Library,2124.59,0.402,8.05
+9032264,U,14,125th St Library,2133.72,0.404,8.08
+9032262,U,14,125th St Library,2141.69,0.406,8.11
+9032261,U,14,125th St Library,2152.12,0.408,8.15
+9032263,U,14,125th St Library,2220.83,0.421,8.41
+9032265,U,14,125th St Library,2405.1,0.456,9.11
+9032267,U,14,125th St Library,3062.89,0.58,11.6
+9032268,U,14,125th St Library,3285.35,0.622,12.44
+9032269,U,14,125th St Library,3329.05,0.631,12.61
+9032271,Q,14,125th St Library,3867.05,0.732,14.65
+9032270,M,14,125th St Library,4159.23,0.788,15.75
+9032272,M,14,125th St Library,4190.63,0.794,15.87
+9032273,U,14,125th St Library,6975.12,1.321,26.42
+9032274,U,14,125th St Library,7033.95,1.332,26.64
+9032281,U,14,125th St Library,6924.21,1.311,26.23
+9032282,U,14,125th St Library,6987.76,1.323,26.47
+9032287,U,14,125th St Library,6665.01,1.262,25.25
+9032288,U,14,125th St Library,6612.54,1.252,25.05
+9032294,U,1,Gaylord White OAC,12042.53,2.281,45.62
+9032295,U,1,Gaylord White OAC,12075.24,2.287,45.74
+9032917,U,1,Gaylord White OAC,9733.53,1.843,36.87
+9032291,U,1,Gaylord White OAC,9876.22,1.87,37.41
+9032383,U,14,125th St Library,5767.14,1.092,21.85
+9032387,U,14,125th St Library,3252.55,0.616,12.32
+9032381,M,14,125th St Library,6452.09,1.222,24.44
+9032388,M,14,125th St Library,5318.22,1.007,20.14
+9032383,M,14,125th St Library,5166.85,0.979,19.57
+9032384,M,14,125th St Library,5143.94,0.974,19.48
+9032385,M,14,125th St Library,5126.1,0.971,19.42
+9032386,M,14,125th St Library,5108.27,0.967,19.35
+9032387,M,14,125th St Library,5083.01,0.963,19.25
+9032390,Q,14,125th St Library,5181.28,0.981,19.63
+9032252,M,14,125th St Library,4809.62,0.911,18.22
+9032390,M,14,125th St Library,4759.84,0.901,18.03
+9032389,M,14,125th St Library,4748.75,0.899,17.99
+0097336,M,14,125th St Library,4666.05,0.884,17.67
+0042893,M,14,125th St Library,4631.32,0.877,17.54
+0097337,M,14,125th St Library,4600.1,0.871,17.42
+9032271,M,14,125th St Library,4479.67,0.848,16.97
+9032392,M,14,125th St Library,4365.63,0.827,16.54
+9032391,M,14,125th St Library,4390.29,0.831,16.63
+9032393,M,14,125th St Library,4758.0,0.901,18.02
+9032394,M,14,125th St Library,5022.67,0.951,19.03
+9032400,Q,1,Gaylord White OAC,7627.39,1.445,28.89
+0096696,Q,1,Gaylord White OAC,7552.05,1.43,28.61
+9032483,M,1,Gaylord White OAC,5208.85,0.987,19.73
+9032487,M,1,Gaylord White OAC,5522.85,1.046,20.92
+9032491,M,1,Gaylord White OAC,7508.43,1.422,28.44
+9032492,M,1,Gaylord White OAC,7533.55,1.427,28.54
+9032493,M,1,Gaylord White OAC,7560.2,1.432,28.64
+9032494,M,1,Gaylord White OAC,7633.33,1.446,28.91
+9032495,M,1,Gaylord White OAC,7854.68,1.488,29.75
+0042044,Q,1,Gaylord White OAC,3213.86,0.609,12.17
+9032627,Q,1,Gaylord White OAC,3228.69,0.611,12.23
+9032629,M,1,Gaylord White OAC,4317.53,0.818,16.35
+9032630,Q,12,Wagner Satellite OAC,1016.15,0.192,3.85
+9032630,M,12,Wagner Satellite OAC,1207.99,0.229,4.58
+9032631,M,12,Wagner Satellite OAC,684.32,0.13,2.59
+9032634,M,12,Wagner Satellite OAC,1339.52,0.254,5.07
+9032632,M,12,Wagner Satellite OAC,1238.2,0.235,4.69
+9031822,M,12,Wagner Satellite OAC,1706.74,0.323,6.46
+9032636,Q,16,Central Harlem SC Ctr Beatrice Lewis,6046.59,1.145,22.9
+9032638,M,16,Central Harlem SC Ctr Beatrice Lewis,6629.54,1.256,25.11
+0042805,U,14,125th St Library,3555.54,0.673,13.47
+9032738,M,1,Gaylord White OAC,4319.03,0.818,16.36
+9032739,M,1,Gaylord White OAC,4290.41,0.813,16.25
+9032740,M,1,Gaylord White OAC,4398.7,0.833,16.66
+9032741,M,1,Gaylord White OAC,4482.74,0.849,16.98
+9032743,M,1,Gaylord White OAC,4627.33,0.876,17.53
+9032745,M,1,Gaylord White OAC,4884.55,0.925,18.5
+9032744,M,1,Gaylord White OAC,4726.06,0.895,17.9
+9032746,M,1,Gaylord White OAC,5166.18,0.978,19.57
+9032749,M,1,Gaylord White OAC,5334.39,1.01,20.21
+9032751,M,1,Gaylord White OAC,5632.62,1.067,21.34
+9032442,M,1,Gaylord White OAC,5957.49,1.128,22.57
+9032752,M,1,Gaylord White OAC,5791.94,1.097,21.94
+9032753,M,1,Gaylord White OAC,5813.74,1.101,22.02
+9032754,M,1,Gaylord White OAC,6025.06,1.141,22.82
+9032755,M,1,Gaylord White OAC,6090.53,1.154,23.07
+9032441,M,1,Gaylord White OAC,6398.16,1.212,24.24
+9032756,M,1,Gaylord White OAC,6249.28,1.184,23.67
+9032757,M,1,Gaylord White OAC,6286.36,1.191,23.81
+9032758,M,1,Gaylord White OAC,6571.34,1.245,24.89
+9032759,M,1,Gaylord White OAC,6564.87,1.243,24.87
+9032760,M,1,Gaylord White OAC,6673.94,1.264,25.28
+9032761,M,1,Gaylord White OAC,6493.07,1.23,24.59
+9032440,M,1,Gaylord White OAC,6705.25,1.27,25.4
+9032762,M,1,Gaylord White OAC,6641.27,1.258,25.16
+9032763,M,1,Gaylord White OAC,6751.62,1.279,25.57
+9032764,M,1,Gaylord White OAC,6966.89,1.319,26.39
+9032438,M,1,Gaylord White OAC,7100.63,1.345,26.9
+9032765,M,1,Gaylord White OAC,7032.55,1.332,26.64
+9032766,M,1,Gaylord White OAC,6967.3,1.32,26.39
+9032767,M,1,Gaylord White OAC,7001.6,1.326,26.52
+9032768,M,1,Gaylord White OAC,7018.36,1.329,26.58
+9032769,M,1,Gaylord White OAC,7066.97,1.338,26.77
+9032770,M,1,Gaylord White OAC,7097.27,1.344,26.88
+9032773,M,1,Gaylord White OAC,7847.25,1.486,29.72
+9032772,M,1,Gaylord White OAC,7729.66,1.464,29.28
+9032399,M,14,125th St Library,7762.68,1.47,29.4
+9032774,M,14,125th St Library,7850.24,1.487,29.74
+9032775,M,14,125th St Library,7391.86,1.4,28.0
+9032776,M,14,125th St Library,7074.53,1.34,26.8
+9033355,M,14,125th St Library,5248.74,0.994,19.88
+9032795,M,14,125th St Library,5128.89,0.971,19.43
+9032797,M,1,Gaylord White OAC,4384.45,0.83,16.61
+9032799,M,1,Gaylord White OAC,4453.03,0.843,16.87
+9032814,U,1,Gaylord White OAC,10477.11,1.984,39.69
+9032293,U,1,Gaylord White OAC,10588.99,2.005,40.11
+0042108,M,1,Gaylord White OAC,11158.11,2.113,42.27
+9032815,M,1,Gaylord White OAC,10590.38,2.006,40.12
+9032821,M,1,Gaylord White OAC,10181.96,1.928,38.57
+9032822,U,1,Gaylord White OAC,10022.76,1.898,37.96
+9032847,M,1,Gaylord White OAC,11357.05,2.151,43.02
+9032848,M,1,Gaylord White OAC,11505.06,2.179,43.58
+9032849,M,1,Gaylord White OAC,11079.14,2.098,41.97
+9032854,M,1,Gaylord White OAC,11566.24,2.191,43.81
+9032855,M,1,Gaylord White OAC,11647.67,2.206,44.12
+9032856,M,1,Gaylord White OAC,11836.45,2.242,44.84
+9032857,M,1,Gaylord White OAC,11917.72,2.257,45.14
+9032858,M,1,Gaylord White OAC,12091.0,2.29,45.8
+9032860,M,1,Gaylord White OAC,11572.95,2.192,43.84
+9032859,M,1,Gaylord White OAC,11586.97,2.195,43.89
+9032294,M,1,Gaylord White OAC,7575.88,1.435,28.7
+9032879,M,1,Gaylord White OAC,4462.05,0.845,16.9
+9032881,M,1,Gaylord White OAC,4462.7,0.845,16.9
+9032882,M,1,Gaylord White OAC,4355.95,0.825,16.5
+9032898,U,1,Gaylord White OAC,10767.31,2.039,40.79
+9032902,U,1,Gaylord White OAC,12013.48,2.275,45.51
+0084115,M,1,Gaylord White OAC,7282.57,1.379,27.59
+0097458,M,1,Gaylord White OAC,7306.81,1.384,27.68
+0084322,M,1,Gaylord White OAC,7332.98,1.389,27.78
+9032902,M,1,Gaylord White OAC,7348.76,1.392,27.84
+9032898,M,1,Gaylord White OAC,6738.96,1.276,25.53
+0097460,M,1,Gaylord White OAC,6699.58,1.269,25.38
+0096812,M,1,Gaylord White OAC,6675.7,1.264,25.29
+0097459,M,1,Gaylord White OAC,6650.89,1.26,25.19
+9032906,M,1,Gaylord White OAC,6183.99,1.171,23.42
+9032903,M,1,Gaylord White OAC,6210.68,1.176,23.53
+9033505,M,1,Gaylord White OAC,5991.93,1.135,22.7
+9032905,M,1,Gaylord White OAC,7670.4,1.453,29.05
+9032911,M,1,Gaylord White OAC,7703.98,1.459,29.18
+9032915,M,1,Gaylord White OAC,8514.2,1.613,32.25
+9032916,M,1,Gaylord White OAC,8582.26,1.625,32.51
+9032920,M,1,Gaylord White OAC,9322.48,1.766,35.31
+9032921,M,1,Gaylord White OAC,8935.73,1.692,33.85
+9032922,M,1,Gaylord White OAC,9444.5,1.789,35.77
+9032923,M,1,Gaylord White OAC,9512.62,1.802,36.03
+9032924,M,1,Gaylord White OAC,9917.06,1.878,37.56
+9032925,M,1,Gaylord White OAC,9970.1,1.888,37.77
+0084164,M,1,Gaylord White OAC,10053.53,1.904,38.08
+9032822,M,1,Gaylord White OAC,10034.49,1.9,38.01
+9032844,M,1,Gaylord White OAC,8641.82,1.637,32.73
+9032926,M,1,Gaylord White OAC,9281.44,1.758,35.16
+9032929,M,14,125th St Library,7984.45,1.512,30.24
+9032928,M,14,125th St Library,8292.46,1.571,31.41
+9033506,M,14,125th St Library,7110.13,1.347,26.93
+9032936,M,14,125th St Library,7274.75,1.378,27.56
+9032941,M,14,125th St Library,7901.18,1.496,29.93
+9032942,M,14,125th St Library,7844.31,1.486,29.71
+9032397,M,14,125th St Library,7922.68,1.501,30.01
+9032834,M,14,125th St Library,8025.76,1.52,30.4
+9032831,M,14,125th St Library,8023.55,1.52,30.39
+9032832,M,14,125th St Library,7994.41,1.514,30.28
+9032943,M,14,125th St Library,8260.39,1.564,31.29
+9032838,M,1,Gaylord White OAC,8679.02,1.644,32.88
+9032843,M,1,Gaylord White OAC,8705.07,1.649,32.97
+9032837,M,1,Gaylord White OAC,8748.6,1.657,33.14
+9032944,M,1,Gaylord White OAC,8816.26,1.67,33.39
+9032945,M,1,Gaylord White OAC,8925.32,1.69,33.81
+9032946,M,1,Gaylord White OAC,9182.96,1.739,34.78
+9032947,M,1,Gaylord White OAC,9359.0,1.773,35.45
+9032950,M,1,Gaylord White OAC,8908.72,1.687,33.75
+9032951,M,1,Gaylord White OAC,9325.93,1.766,35.33
+9032968,M,1,Gaylord White OAC,8087.01,1.532,30.63
+9032970,M,1,Gaylord White OAC,8056.07,1.526,30.52
+9032966,M,1,Gaylord White OAC,8114.88,1.537,30.74
+9032969,M,1,Gaylord White OAC,8154.76,1.544,30.89
+9032971,M,1,Gaylord White OAC,7553.88,1.431,28.61
+9032973,M,1,Gaylord White OAC,8891.23,1.684,33.68
+9032939,M,1,Gaylord White OAC,8943.4,1.694,33.88
+9032974,M,1,Gaylord White OAC,8412.9,1.593,31.87
+9032975,M,1,Gaylord White OAC,8471.09,1.604,32.09
+9032976,M,1,Gaylord White OAC,9668.48,1.831,36.62
+9032977,M,1,Gaylord White OAC,9967.81,1.888,37.76
+9032978,M,1,Gaylord White OAC,10373.84,1.965,39.29
+9032979,M,1,Gaylord White OAC,10578.45,2.003,40.07
+9032980,M,1,Gaylord White OAC,9896.57,1.874,37.49
+9032981,M,1,Gaylord White OAC,10332.61,1.957,39.14
+9032985,M,1,Gaylord White OAC,9013.37,1.707,34.14
+9032987,M,1,Gaylord White OAC,9789.17,1.854,37.08
+9032990,M,14,125th St Library,7938.06,1.503,30.07
+9032937,M,14,125th St Library,8041.16,1.523,30.46
+9032991,M,14,125th St Library,8527.9,1.615,32.3
+9032992,M,14,125th St Library,8603.29,1.629,32.59
+9032993,M,14,125th St Library,8775.73,1.662,33.24
+9032994,M,14,125th St Library,8971.49,1.699,33.98
+9032995,M,14,125th St Library,9100.7,1.724,34.47
+9032996,M,14,125th St Library,9243.44,1.751,35.01
+9032997,M,14,125th St Library,9436.79,1.787,35.75
+9032998,M,14,125th St Library,9336.45,1.768,35.37
+9032999,M,14,125th St Library,9475.74,1.795,35.89
+9033000,M,14,125th St Library,9294.21,1.76,35.21
+9033002,M,14,125th St Library,9796.9,1.855,37.11
+9033003,M,14,125th St Library,9461.44,1.792,35.84
+9033004,M,14,125th St Library,8605.3,1.63,32.6
+9033005,M,14,125th St Library,8681.09,1.644,32.88
+9033007,M,14,125th St Library,8693.52,1.646,32.93
+9033008,M,14,125th St Library,9190.75,1.741,34.81
+9032934,M,14,125th St Library,9097.75,1.723,34.46
+9033017,M,14,125th St Library,9787.66,1.854,37.07
+9033018,M,14,125th St Library,9881.75,1.872,37.43
+9033019,M,14,125th St Library,9683.62,1.834,36.68
+9033020,M,14,125th St Library,9787.44,1.854,37.07
+9033023,M,14,125th St Library,9498.39,1.799,35.98
+9033024,M,14,125th St Library,9656.84,1.829,36.58
+9033025,M,14,125th St Library,9251.17,1.752,35.04
+9033026,M,14,125th St Library,9329.71,1.767,35.34
+9033027,M,14,125th St Library,9370.77,1.775,35.5
+9033028,M,14,125th St Library,9387.65,1.778,35.56
+9033029,M,14,125th St Library,9434.14,1.787,35.74
+9033036,M,14,125th St Library,7810.97,1.479,29.59
+9033073,M,14,125th St Library,7991.07,1.513,30.27
+9033076,M,14,125th St Library,8070.69,1.529,30.57
+9033079,M,14,125th St Library,8030.59,1.521,30.42
+9033080,M,14,125th St Library,8093.4,1.533,30.66
+9033038,M,14,125th St Library,8013.08,1.518,30.35
+9033088,M,14,125th St Library,8652.65,1.639,32.78
+9033091,M,14,125th St Library,8772.85,1.662,33.23
+9033095,M,14,125th St Library,8850.39,1.676,33.52
+9033094,M,14,125th St Library,8898.47,1.685,33.71
+9033097,M,14,125th St Library,8880.28,1.682,33.64
+9033096,M,14,125th St Library,8987.87,1.702,34.04
+9033103,M,14,125th St Library,8852.73,1.677,33.53
+9033100,M,14,125th St Library,8964.4,1.698,33.96
+9033108,M,14,125th St Library,8780.23,1.663,33.26
+9033111,M,14,125th St Library,8997.23,1.704,34.08
+9033112,M,14,125th St Library,9120.46,1.727,34.55
+9033110,M,14,125th St Library,9189.47,1.74,34.81
+9033113,M,14,125th St Library,9532.0,1.805,36.11
+9033114,M,14,125th St Library,9593.95,1.817,36.34
+9033124,M,14,125th St Library,8048.93,1.524,30.49
+9033115,M,14,125th St Library,8221.74,1.557,31.14
+9033039,M,1,Gaylord White OAC,8986.29,1.702,34.04
+9033125,M,1,Gaylord White OAC,9099.27,1.723,34.47
+9033128,M,14,125th St Library,9536.24,1.806,36.12
+9033116,M,14,125th St Library,9661.51,1.83,36.6
+9033131,M,14,125th St Library,10134.57,1.919,38.39
+9033130,M,14,125th St Library,9771.74,1.851,37.01
+9033132,M,14,125th St Library,10196.94,1.931,38.62
+9033133,M,14,125th St Library,10259.31,1.943,38.86
+9033136,M,14,125th St Library,10281.4,1.947,38.94
+9033134,M,1,Gaylord White OAC,10179.24,1.928,38.56
+9033137,M,1,Gaylord White OAC,9778.44,1.852,37.04
+9033135,M,1,Gaylord White OAC,9842.7,1.864,37.28
+9033138,M,1,Gaylord White OAC,9704.89,1.838,36.76
+9033139,M,1,Gaylord White OAC,9370.74,1.775,35.5
+9033129,M,1,Gaylord White OAC,9347.95,1.77,35.41
+9033141,M,14,125th St Library,9952.44,1.885,37.7
+9033142,M,14,125th St Library,10468.94,1.983,39.66
+9033143,M,1,Gaylord White OAC,9862.86,1.868,37.36
+9033144,M,1,Gaylord White OAC,9673.12,1.832,36.64
+9033140,M,14,125th St Library,9848.01,1.865,37.3
+9033147,M,1,Gaylord White OAC,9452.3,1.79,35.8
+9033146,M,1,Gaylord White OAC,9800.8,1.856,37.12
+9033148,M,14,125th St Library,8265.69,1.565,31.31
+9033149,M,14,125th St Library,8607.0,1.63,32.6
+9033150,M,14,125th St Library,8636.88,1.636,32.72
+9033151,M,14,125th St Library,8668.15,1.642,32.83
+9033152,M,14,125th St Library,9037.19,1.712,34.23
+9033153,M,14,125th St Library,9079.82,1.72,34.39
+9033154,M,14,125th St Library,9203.46,1.743,34.86
+9033155,M,14,125th St Library,9498.57,1.799,35.98
+9033156,M,14,125th St Library,9433.13,1.787,35.73
+9033157,M,14,125th St Library,9235.95,1.749,34.98
+9033158,M,14,125th St Library,8803.43,1.667,33.35
+9033159,M,14,125th St Library,8739.14,1.655,33.1
+9033160,M,1,Gaylord White OAC,8734.44,1.654,33.09
+9033161,M,1,Gaylord White OAC,9122.29,1.728,34.55
+9033162,M,1,Gaylord White OAC,9583.79,1.815,36.3
+9033163,M,14,125th St Library,9598.94,1.818,36.36
+9033164,M,14,125th St Library,9575.02,1.813,36.27
+9033165,M,14,125th St Library,9176.56,1.738,34.76
+9033166,M,14,125th St Library,9915.98,1.878,37.56
+9033167,M,1,Gaylord White OAC,9191.39,1.741,34.82
+9033168,M,1,Gaylord White OAC,9337.24,1.768,35.37
+9033169,M,1,Gaylord White OAC,8662.1,1.641,32.81
+9033170,M,1,Gaylord White OAC,8537.5,1.617,32.34
+9033040,M,1,Gaylord White OAC,8506.94,1.611,32.22
+9033171,M,1,Gaylord White OAC,8668.98,1.642,32.84
+9033172,M,1,Gaylord White OAC,8883.41,1.682,33.65
+9033173,M,1,Gaylord White OAC,8964.94,1.698,33.96
+9033174,M,1,Gaylord White OAC,9171.32,1.737,34.74
+9033176,M,1,Gaylord White OAC,9174.61,1.738,34.75
+9033177,M,1,Gaylord White OAC,9241.98,1.75,35.01
+9033178,M,14,125th St Library,9402.55,1.781,35.62
+9033188,M,14,125th St Library,9244.28,1.751,35.02
+9033189,M,1,Gaylord White OAC,9383.73,1.777,35.54
+9033190,M,1,Gaylord White OAC,9442.78,1.788,35.77
+9033191,M,1,Gaylord White OAC,9505.87,1.8,36.01
+9033192,M,14,125th St Library,9000.75,1.705,34.09
+9033194,M,14,125th St Library,9396.55,1.78,35.59
+9033195,M,14,125th St Library,9509.53,1.801,36.02
+9033196,M,14,125th St Library,9081.1,1.72,34.4
+9033197,M,14,125th St Library,9248.46,1.752,35.03
+9033198,M,14,125th St Library,9414.02,1.783,35.66
+9033199,M,14,125th St Library,9466.53,1.793,35.86
+9033200,M,14,125th St Library,9486.04,1.797,35.93
+9033201,M,14,125th St Library,9447.17,1.789,35.78
+9033202,M,14,125th St Library,9423.11,1.785,35.69
+9033203,M,1,Gaylord White OAC,9570.47,1.813,36.25
+9033204,M,1,Gaylord White OAC,9631.49,1.824,36.48
+9033205,M,14,125th St Library,8505.17,1.611,32.22
+9033206,M,14,125th St Library,8875.98,1.681,33.62
+9033207,M,14,125th St Library,8914.84,1.688,33.77
+9033208,M,1,Gaylord White OAC,8972.57,1.699,33.99
+9033209,M,1,Gaylord White OAC,9129.13,1.729,34.58
+9033210,M,1,Gaylord White OAC,9173.61,1.737,34.75
+9033211,M,1,Gaylord White OAC,9216.98,1.746,34.91
+9033212,M,1,Gaylord White OAC,9265.53,1.755,35.1
+9033213,M,1,Gaylord White OAC,9065.21,1.717,34.34
+9033214,M,1,Gaylord White OAC,8999.41,1.704,34.09
+9033215,M,1,Gaylord White OAC,8275.81,1.567,31.35
+9033487,M,1,Gaylord White OAC,9144.91,1.732,34.64
+9033219,M,1,Gaylord White OAC,8287.96,1.57,31.39
+9033233,M,1,Gaylord White OAC,10283.36,1.948,38.95
+9033234,M,1,Gaylord White OAC,9630.83,1.824,36.48
+9033235,M,1,Gaylord White OAC,9802.83,1.857,37.13
+9033236,M,1,Gaylord White OAC,10002.36,1.894,37.89
+9033237,M,1,Gaylord White OAC,10073.1,1.908,38.16
+9033238,M,1,Gaylord White OAC,10216.15,1.935,38.7
+9033239,M,1,Gaylord White OAC,10169.39,1.926,38.52
+9033245,M,1,Gaylord White OAC,9950.32,1.885,37.69
+9033246,M,1,Gaylord White OAC,10165.56,1.925,38.51
+9042476,M,1,Gaylord White OAC,10431.83,1.976,39.51
+9033248,M,1,Gaylord White OAC,10247.19,1.941,38.82
+9033249,M,1,Gaylord White OAC,10464.17,1.982,39.64
+9033250,M,1,Gaylord White OAC,10422.39,1.974,39.48
+9033251,M,1,Gaylord White OAC,10330.24,1.956,39.13
+9033253,M,1,Gaylord White OAC,10402.43,1.97,39.4
+9033263,M,1,Gaylord White OAC,11866.76,2.247,44.95
+9033269,Q,14,125th St Library,5132.66,0.972,19.44
+9033276,M,14,125th St Library,6730.73,1.275,25.5
+9033277,M,14,125th St Library,7485.15,1.418,28.35
+9033291,M,14,125th St Library,6195.37,1.173,23.47
+9033292,M,14,125th St Library,5829.68,1.104,22.08
+9033336,M,14,125th St Library,5373.67,1.018,20.35
+9033353,M,14,125th St Library,4236.58,0.802,16.05
+9033354,M,14,125th St Library,4768.26,0.903,18.06
+9033356,M,14,125th St Library,5062.21,0.959,19.18
+0078534,M,14,125th St Library,5107.65,0.967,19.35
+9033365,M,14,125th St Library,7421.54,1.406,28.11
+9033366,M,14,125th St Library,7387.74,1.399,27.98
+9033367,M,14,125th St Library,7716.39,1.461,29.23
+9033368,M,14,125th St Library,7952.6,1.506,30.12
+9033370,M,14,125th St Library,8548.79,1.619,32.38
+9033372,M,14,125th St Library,8936.3,1.692,33.85
+9033377,M,14,125th St Library,9179.06,1.738,34.77
+9033378,M,14,125th St Library,9005.93,1.706,34.11
+9033379,M,14,125th St Library,8745.95,1.656,33.13
+9033380,M,14,125th St Library,8316.78,1.575,31.5
+9033381,M,14,125th St Library,7980.12,1.511,30.23
+9033382,M,14,125th St Library,7727.4,1.464,29.27
+9033393,M,14,125th St Library,7943.52,1.504,30.09
+9032830,M,1,Gaylord White OAC,8352.19,1.582,31.64
+9033403,M,1,Gaylord White OAC,8207.33,1.554,31.09
+9033404,M,1,Gaylord White OAC,7900.2,1.496,29.93
+9033405,M,1,Gaylord White OAC,7801.09,1.477,29.55
+9033406,M,1,Gaylord White OAC,8180.36,1.549,30.99
+9033407,M,1,Gaylord White OAC,8533.19,1.616,32.32
+9033408,M,1,Gaylord White OAC,8481.68,1.606,32.13
+9033413,M,1,Gaylord White OAC,10198.77,1.932,38.63
+9033426,M,1,Gaylord White OAC,11998.96,2.273,45.45
+9033427,M,1,Gaylord White OAC,11648.65,2.206,44.12
+0071498,Q,1,Gaylord White OAC,2906.02,0.55,11.01
+9033442,Q,1,Gaylord White OAC,2933.58,0.556,11.11
+9033442,M,1,Gaylord White OAC,2624.21,0.497,9.94
+9032878,M,1,Gaylord White OAC,5070.83,0.96,19.21
+9033445,M,1,Gaylord White OAC,4845.62,0.918,18.35
+9033448,M,1,Gaylord White OAC,6533.56,1.237,24.75
+9033449,M,1,Gaylord White OAC,6340.34,1.201,24.02
+9033454,M,1,Gaylord White OAC,6805.39,1.289,25.78
+9033455,M,1,Gaylord White OAC,7350.59,1.392,27.84
+9033452,M,1,Gaylord White OAC,7414.41,1.404,28.08
+9033456,M,1,Gaylord White OAC,6852.26,1.298,25.96
+9033457,M,1,Gaylord White OAC,6982.29,1.322,26.45
+9033459,M,1,Gaylord White OAC,7347.83,1.392,27.83
+9033451,M,1,Gaylord White OAC,7411.74,1.404,28.07
+9033460,M,1,Gaylord White OAC,7640.39,1.447,28.94
+9033453,M,1,Gaylord White OAC,7854.01,1.488,29.75
+9033463,M,1,Gaylord White OAC,6633.32,1.256,25.13
+9033464,M,1,Gaylord White OAC,6692.75,1.268,25.35
+9032436,M,1,Gaylord White OAC,7508.94,1.422,28.44
+9032748,M,1,Gaylord White OAC,5306.67,1.005,20.1
+9033482,M,14,125th St Library,9171.0,1.737,34.74
+9033483,M,14,125th St Library,8858.37,1.678,33.55
+9032933,M,14,125th St Library,8980.64,1.701,34.02
+9033484,M,14,125th St Library,9167.59,1.736,34.73
+9033488,M,1,Gaylord White OAC,8174.42,1.548,30.96
+9033491,M,1,Gaylord White OAC,6297.09,1.193,23.85
+9032869,M,1,Gaylord White OAC,5921.37,1.121,22.43
+9033507,M,14,125th St Library,8403.35,1.592,31.83
+9033508,M,14,125th St Library,9442.34,1.788,35.77
+9033374,M,14,125th St Library,9570.0,1.812,36.25
+9033509,M,14,125th St Library,9623.9,1.823,36.45
+9033373,M,14,125th St Library,9502.29,1.8,35.99
+9033510,M,14,125th St Library,9357.37,1.772,35.44
+9033511,M,14,125th St Library,8120.51,1.538,30.76
+9033512,M,14,125th St Library,8275.68,1.567,31.35
+9033513,M,14,125th St Library,8407.01,1.592,31.84
+9033520,M,1,Gaylord White OAC,6396.19,1.211,24.23
+9033534,M,14,125th St Library,8884.63,1.683,33.65
+9033530,M,14,125th St Library,9324.33,1.766,35.32
+9033466,M,14,125th St Library,7668.85,1.452,29.05
+9033536,M,14,125th St Library,9938.89,1.882,37.65
+9033535,M,14,125th St Library,9522.03,1.803,36.07
+9033538,M,14,125th St Library,9892.98,1.874,37.47
+9034138,M,12,Wagner Satellite OAC,1474.33,0.279,5.58
+0042148,M,12,Wagner Satellite OAC,1727.46,0.327,6.54
+9034846,M,14,125th St Library,906.2,0.172,3.43
+0104108,M,1,Gaylord White OAC,5181.77,0.981,19.63
+0023811,M,1,Gaylord White OAC,5133.84,0.972,19.45
+0084413,Q,14,125th St Library,1803.03,0.341,6.83
+9035181,Q,14,125th St Library,1835.09,0.348,6.95
+9035180,Q,14,125th St Library,1891.02,0.358,7.16
+9035768,Q,1,Gaylord White OAC,3032.35,0.574,11.49
+0071496,M,1,Gaylord White OAC,3304.3,0.626,12.52
+9035348,M,1,Gaylord White OAC,3334.63,0.632,12.63
+9032627,M,1,Gaylord White OAC,3549.59,0.672,13.45
+9035350,O,5,Jefferson OAC,1520.5,0.288,5.76
+0063714,M,5,Jefferson OAC,1620.36,0.307,6.14
+9035352,M,5,Jefferson OAC,1656.13,0.314,6.27
+9031814,M,5,Jefferson OAC,1684.94,0.319,6.38
+9035415,M,16,Central Harlem SC Ctr Beatrice Lewis,894.76,0.169,3.39
+9035414,O,16,Central Harlem SC Ctr Beatrice Lewis,734.97,0.139,2.78
+9032195,O,16,Central Harlem SC Ctr Beatrice Lewis,648.14,0.123,2.46
+9035416,O,16,Central Harlem SC Ctr Beatrice Lewis,662.37,0.125,2.51
+0042547,O,16,Central Harlem SC Ctr Beatrice Lewis,612.93,0.116,2.32
+9035418,M,16,Central Harlem SC Ctr Beatrice Lewis,442.42,0.084,1.68
+9035419,M,16,Central Harlem SC Ctr Beatrice Lewis,865.16,0.164,3.28
+9032777,M,14,125th St Library,6417.71,1.215,24.31
+9035769,M,1,Gaylord White OAC,3173.04,0.601,12.02
+9035769,Q,1,Gaylord White OAC,3153.4,0.597,11.94
+9037629,Q,5,Jefferson OAC,1298.02,0.246,4.92
+9038218,M,16,Central Harlem SC Ctr Beatrice Lewis,4210.5,0.797,15.95
+0071445,Q,16,Central Harlem SC Ctr Beatrice Lewis,4656.99,0.882,17.64
+9039091,M,16,Central Harlem SC Ctr Beatrice Lewis,4674.54,0.885,17.71
+9039093,M,16,Central Harlem SC Ctr Beatrice Lewis,4703.54,0.891,17.82
+9033145,M,1,Gaylord White OAC,10422.33,1.974,39.48
+9039161,M,1,Gaylord White OAC,9969.72,1.888,37.76
+9039665,M,1,Gaylord White OAC,7827.58,1.482,29.65
+9040521,M,10,Casabe Senior Houses aka East Harlem OAC,765.99,0.145,2.9
+9042195,M,10,Casabe Senior Houses aka East Harlem OAC,1091.75,0.207,4.14
+0042535,M,10,Casabe Senior Houses aka East Harlem OAC,1116.06,0.211,4.23
+9042198,M,10,Casabe Senior Houses aka East Harlem OAC,1355.64,0.257,5.13
+0042537,M,10,Casabe Senior Houses aka East Harlem OAC,1377.32,0.261,5.22
+9042204,M,14,125th St Library,1456.9,0.276,5.52
+0042538,M,14,125th St Library,1481.69,0.281,5.61
+9042225,M,6,Corsi OAC,1216.66,0.23,4.61
+9042295,M,12,Wagner Satellite OAC,621.58,0.118,2.35
+9031846,Q,16,Central Harlem SC Ctr Beatrice Lewis,4883.81,0.925,18.5
+9045057,M,1,Gaylord White OAC,2943.48,0.557,11.15
+9045058,M,1,Gaylord White OAC,2777.85,0.526,10.52
+9045174,M,4,Carver OAC,2007.12,0.38,7.6
+9045175,M,4,Carver OAC,1913.11,0.362,7.25
+9045176,M,4,Carver OAC,1601.06,0.303,6.06
+9045177,M,4,Carver OAC,1730.57,0.328,6.56
+9045178,M,4,Carver OAC,1776.48,0.336,6.73
+9045181,M,1,Gaylord White OAC,564.88,0.107,2.14
+9045182,M,1,Gaylord White OAC,537.38,0.102,2.04
+9045188,M,4,Carver OAC,1575.39,0.298,5.97
+9045189,M,4,Carver OAC,1546.59,0.293,5.86
+9045204,M,4,Carver OAC,2383.11,0.451,9.03
+9045209,M,3,Lehman Village Senior Program (Social Club) OAC,1315.52,0.249,4.98
+9045211,M,2,CBN Leonard Covello (ISC) Senior Program OAC,1273.8,0.241,4.83
+9045215,M,3,Lehman Village Senior Program (Social Club) OAC,611.48,0.116,2.32
+9045218,M,3,Lehman Village Senior Program (Social Club) OAC,566.12,0.107,2.14
+9045219,M,10,Casabe Senior Houses aka East Harlem OAC,1170.33,0.222,4.43
+9045223,M,6,Corsi OAC,848.6,0.161,3.21
+9045222,M,6,Corsi OAC,872.73,0.165,3.31
+0023616,M,4,Carver OAC,1990.89,0.377,7.54
+9045298,M,4,Carver OAC,1645.17,0.312,6.23
+9045300,M,4,Carver OAC,1592.61,0.302,6.03
+9032219,Q,16,Central Harlem SC Ctr Beatrice Lewis,2037.24,0.386,7.72
+9032220,Q,16,Central Harlem SC Ctr Beatrice Lewis,2487.64,0.471,9.42
+9032203,Q,16,Central Harlem SC Ctr Beatrice Lewis,1525.14,0.289,5.78
+9032204,Q,16,Central Harlem SC Ctr Beatrice Lewis,1977.15,0.374,7.49
+9031894,Q,16,Central Harlem SC Ctr Beatrice Lewis,6300.09,1.193,23.86
+9031848,Q,16,Central Harlem SC Ctr Beatrice Lewis,5283.45,1.001,20.01
+9046252,M,4,Carver OAC,2126.67,0.403,8.06
+9046273,M,14,125th St Library,5279.43,1.0,20.0
+9046274,M,14,125th St Library,5490.65,1.04,20.8
+9046275,M,14,125th St Library,5521.72,1.046,20.92
+9046276,M,14,125th St Library,5811.28,1.101,22.01
+9032395,M,14,125th St Library,6545.41,1.24,24.79
+0042354,M,14,125th St Library,7837.8,1.484,29.69
+0042353,M,14,125th St Library,7755.05,1.469,29.38
+9035179,Q,14,125th St Library,2525.23,0.478,9.57
+9032396,M,14,125th St Library,7503.94,1.421,28.42
+9047262,M,4,Carver OAC,1891.25,0.358,7.16
+9047925,M,14,125th St Library,5177.65,0.981,19.61
+0096103,M,14,125th St Library,5127.18,0.971,19.42
+0078533,M,14,125th St Library,5146.46,0.975,19.49
+9047961,M,1,Gaylord White OAC,9923.5,1.879,37.59
+9047980,Q,1,Gaylord White OAC,3153.57,0.597,11.95
+9048003,M,14,125th St Library,7314.46,1.385,27.71
+9048001,M,14,125th St Library,7444.9,1.41,28.2
+9047996,M,14,125th St Library,7424.23,1.406,28.12
+9047999,M,14,125th St Library,7399.0,1.401,28.03
+9047998,M,14,125th St Library,7364.1,1.395,27.89
+9048002,M,14,125th St Library,7341.74,1.39,27.81
+9048007,Q,16,Central Harlem SC Ctr Beatrice Lewis,1366.21,0.259,5.18
+9032211,Q,16,Central Harlem SC Ctr Beatrice Lewis,1395.9,0.264,5.29
+9048013,U,1,Gaylord White OAC,11087.95,2.1,42.0
+9048014,U,1,Gaylord White OAC,11284.31,2.137,42.74
+9048016,Q,16,Central Harlem SC Ctr Beatrice Lewis,1323.05,0.251,5.01
+9048018,Q,16,Central Harlem SC Ctr Beatrice Lewis,1832.08,0.347,6.94
+9048019,Q,16,Central Harlem SC Ctr Beatrice Lewis,1414.89,0.268,5.36
+9048008,Q,16,Central Harlem SC Ctr Beatrice Lewis,1424.04,0.27,5.39
+9065057,M,16,Central Harlem SC Ctr Beatrice Lewis,1385.91,0.262,5.25
+9048016,M,16,Central Harlem SC Ctr Beatrice Lewis,2107.04,0.399,7.98
+9048017,M,16,Central Harlem SC Ctr Beatrice Lewis,2072.1,0.392,7.85
+9048018,M,16,Central Harlem SC Ctr Beatrice Lewis,2035.52,0.386,7.71
+9048019,M,16,Central Harlem SC Ctr Beatrice Lewis,1508.46,0.286,5.71
+9048092,M,1,Gaylord White OAC,613.65,0.116,2.32
+9048077,M,3,Lehman Village Senior Program (Social Club) OAC,563.17,0.107,2.13
+9048082,M,3,Lehman Village Senior Program (Social Club) OAC,517.52,0.098,1.96
+9048094,M,1,Gaylord White OAC,585.78,0.111,2.22
+9049242,M,1,Gaylord White OAC,2571.37,0.487,9.74
+9049419,U,1,Gaylord White OAC,12603.77,2.387,47.74
+9032296,U,1,Gaylord White OAC,13165.95,2.494,49.87
+0100964,M,14,125th St Library,7720.99,1.462,29.25
+9033037,M,14,125th St Library,7924.78,1.501,30.02
+0042229,M,14,125th St Library,8633.49,1.635,32.7
+9039159,M,1,Gaylord White OAC,8565.91,1.622,32.45
+9051303,M,1,Gaylord White OAC,959.1,0.182,3.63
+9051308,M,1,Gaylord White OAC,932.89,0.177,3.53
+9051317,M,6,Corsi OAC,1015.09,0.192,3.85
+9051319,M,6,Corsi OAC,1028.46,0.195,3.9
+9051416,M,16,Central Harlem SC Ctr Beatrice Lewis,5275.9,0.999,19.98
+9051417,M,16,Central Harlem SC Ctr Beatrice Lewis,5309.27,1.006,20.11
+9051442,M,6,Corsi OAC,1321.81,0.25,5.01
+9051446,M,6,Corsi OAC,1269.0,0.24,4.81
+9051449,M,3,Lehman Village Senior Program (Social Club) OAC,850.85,0.161,3.22
+9052339,M,10,Casabe Senior Houses aka East Harlem OAC,1517.82,0.287,5.75
+9052340,M,10,Casabe Senior Houses aka East Harlem OAC,1623.79,0.308,6.15
+9052351,M,4,Carver OAC,790.03,0.15,2.99
+9052353,M,4,Carver OAC,754.32,0.143,2.86
+9052516,M,12,Wagner Satellite OAC,1207.89,0.229,4.58
+9052517,M,12,Wagner Satellite OAC,1087.86,0.206,4.12
+9053533,M,16,Central Harlem SC Ctr Beatrice Lewis,5541.36,1.049,20.99
+9031810,M,5,Jefferson OAC,3267.03,0.619,12.38
+9053680,M,5,Jefferson OAC,2816.97,0.534,10.67
+9031811,M,5,Jefferson OAC,2706.55,0.513,10.25
+9053681,M,5,Jefferson OAC,2299.42,0.435,8.71
+9053682,M,5,Jefferson OAC,3503.67,0.664,13.27
+9053683,M,5,Jefferson OAC,2658.58,0.504,10.07
+9053684,M,5,Jefferson OAC,2223.48,0.421,8.42
+9053686,M,12,Wagner Satellite OAC,2194.05,0.416,8.31
+9053687,M,12,Wagner Satellite OAC,2023.07,0.383,7.66
+9031821,M,12,Wagner Satellite OAC,1666.41,0.316,6.31
+9032635,M,12,Wagner Satellite OAC,1389.96,0.263,5.27
+9054558,M,10,Casabe Senior Houses aka East Harlem OAC,1856.31,0.352,7.03
+9054047,M,10,Casabe Senior Houses aka East Harlem OAC,1805.56,0.342,6.84
+9054048,M,10,Casabe Senior Houses aka East Harlem OAC,1663.98,0.315,6.3
+9054049,M,10,Casabe Senior Houses aka East Harlem OAC,1502.76,0.285,5.69
+9054050,M,10,Casabe Senior Houses aka East Harlem OAC,1458.91,0.276,5.53
+9054051,M,10,Casabe Senior Houses aka East Harlem OAC,1584.38,0.3,6.0
+9054061,M,10,Casabe Senior Houses aka East Harlem OAC,1273.23,0.241,4.82
+9054062,M,10,Casabe Senior Houses aka East Harlem OAC,1405.29,0.266,5.32
+9054064,M,10,Casabe Senior Houses aka East Harlem OAC,1522.13,0.288,5.77
+9054065,M,10,Casabe Senior Houses aka East Harlem OAC,1708.49,0.324,6.47
+9054067,M,10,Casabe Senior Houses aka East Harlem OAC,1967.44,0.373,7.45
+9054068,M,10,Casabe Senior Houses aka East Harlem OAC,1792.99,0.34,6.79
+9054069,M,10,Casabe Senior Houses aka East Harlem OAC,1968.7,0.373,7.46
+9054111,Q,10,Casabe Senior Houses aka East Harlem OAC,1655.79,0.314,6.27
+9054112,Q,10,Casabe Senior Houses aka East Harlem OAC,1887.86,0.358,7.15
+9054115,Q,10,Casabe Senior Houses aka East Harlem OAC,1854.95,0.351,7.03
+9054116,U,10,Casabe Senior Houses aka East Harlem OAC,1970.65,0.373,7.46
+9054117,U,10,Casabe Senior Houses aka East Harlem OAC,1971.28,0.373,7.47
+9054118,M,10,Casabe Senior Houses aka East Harlem OAC,2223.58,0.421,8.42
+9054109,M,10,Casabe Senior Houses aka East Harlem OAC,2059.3,0.39,7.8
+9054120,M,10,Casabe Senior Houses aka East Harlem OAC,2309.4,0.437,8.75
+9054122,U,10,Casabe Senior Houses aka East Harlem OAC,2100.36,0.398,7.96
+9054107,M,10,Casabe Senior Houses aka East Harlem OAC,2026.65,0.384,7.68
+9054108,M,10,Casabe Senior Houses aka East Harlem OAC,2140.96,0.405,8.11
+9054159,M,10,Casabe Senior Houses aka East Harlem OAC,2167.7,0.411,8.21
+9054161,M,10,Casabe Senior Houses aka East Harlem OAC,2206.23,0.418,8.36
+9054160,M,10,Casabe Senior Houses aka East Harlem OAC,2190.59,0.415,8.3
+9054182,Q,10,Casabe Senior Houses aka East Harlem OAC,1973.17,0.374,7.47
+9054183,Q,10,Casabe Senior Houses aka East Harlem OAC,1965.73,0.372,7.45
+9054184,Q,10,Casabe Senior Houses aka East Harlem OAC,2077.19,0.393,7.87
+9054565,M,10,Casabe Senior Houses aka East Harlem OAC,1974.14,0.374,7.48
+9054152,M,10,Casabe Senior Houses aka East Harlem OAC,1942.82,0.368,7.36
+9054153,Q,10,Casabe Senior Houses aka East Harlem OAC,1944.14,0.368,7.36
+9054185,Q,10,Casabe Senior Houses aka East Harlem OAC,2299.82,0.436,8.71
+9054186,Q,10,Casabe Senior Houses aka East Harlem OAC,2349.35,0.445,8.9
+9054241,M,10,Casabe Senior Houses aka East Harlem OAC,2416.83,0.458,9.15
+9054237,M,10,Casabe Senior Houses aka East Harlem OAC,2392.28,0.453,9.06
+9054242,M,10,Casabe Senior Houses aka East Harlem OAC,2519.47,0.477,9.54
+9054245,M,10,Casabe Senior Houses aka East Harlem OAC,2345.87,0.444,8.89
+9054244,M,10,Casabe Senior Houses aka East Harlem OAC,2495.92,0.473,9.45
+9054110,M,10,Casabe Senior Houses aka East Harlem OAC,2263.34,0.429,8.57
+9054572,M,10,Casabe Senior Houses aka East Harlem OAC,2232.97,0.423,8.46
+9054571,M,10,Casabe Senior Houses aka East Harlem OAC,2321.14,0.44,8.79
+9054283,M,10,Casabe Senior Houses aka East Harlem OAC,2583.9,0.489,9.79
+9054285,M,10,Casabe Senior Houses aka East Harlem OAC,2628.44,0.498,9.96
+9054557,M,10,Casabe Senior Houses aka East Harlem OAC,1934.08,0.366,7.33
+9054559,M,10,Casabe Senior Houses aka East Harlem OAC,1571.46,0.298,5.95
+9054560,M,10,Casabe Senior Houses aka East Harlem OAC,2410.86,0.457,9.13
+9054564,M,10,Casabe Senior Houses aka East Harlem OAC,1884.27,0.357,7.14
+9054566,M,10,Casabe Senior Houses aka East Harlem OAC,2222.58,0.421,8.42
+9054567,M,10,Casabe Senior Houses aka East Harlem OAC,1408.81,0.267,5.34
+9054568,M,10,Casabe Senior Houses aka East Harlem OAC,1630.02,0.309,6.17
+9054569,M,10,Casabe Senior Houses aka East Harlem OAC,2113.42,0.4,8.01
+9054570,M,10,Casabe Senior Houses aka East Harlem OAC,2229.84,0.422,8.45
+9054573,M,10,Casabe Senior Houses aka East Harlem OAC,2381.17,0.451,9.02
+9054574,M,10,Casabe Senior Houses aka East Harlem OAC,2476.65,0.469,9.38
+9054575,M,10,Casabe Senior Houses aka East Harlem OAC,2294.03,0.434,8.69
+9054576,M,10,Casabe Senior Houses aka East Harlem OAC,2671.59,0.506,10.12
+9054577,M,10,Casabe Senior Houses aka East Harlem OAC,2754.02,0.522,10.43
+9054578,M,10,Casabe Senior Houses aka East Harlem OAC,2546.6,0.482,9.65
+9054579,M,10,Casabe Senior Houses aka East Harlem OAC,2603.04,0.493,9.86
+9054580,M,10,Casabe Senior Houses aka East Harlem OAC,2324.01,0.44,8.8
+9054581,M,10,Casabe Senior Houses aka East Harlem OAC,2517.04,0.477,9.53
+9042217,M,12,Wagner Satellite OAC,2101.29,0.398,7.96
+9055925,M,12,Wagner Satellite OAC,1947.03,0.369,7.38
+9055926,M,12,Wagner Satellite OAC,1642.86,0.311,6.22
+9056039,M,1,Gaylord White OAC,2812.67,0.533,10.65
+9056495,M,16,Central Harlem SC Ctr Beatrice Lewis,2490.04,0.472,9.43
+9056512,M,3,Lehman Village Senior Program (Social Club) OAC,2028.5,0.384,7.68
+9056513,M,3,Lehman Village Senior Program (Social Club) OAC,1822.45,0.345,6.9
+9056855,M,6,Corsi OAC,681.02,0.129,2.58
+9056857,M,6,Corsi OAC,203.21,0.038,0.77
+9056613,M,6,Corsi OAC,831.18,0.157,3.15
+9056966,M,10,Casabe Senior Houses aka East Harlem OAC,1340.97,0.254,5.08
+9056531,M,6,Corsi OAC,881.3,0.167,3.34
+9057614,M,1,Gaylord White OAC,2316.87,0.439,8.78
+9057865,M,12,Wagner Satellite OAC,1110.36,0.21,4.21
+9057875,M,4,Carver OAC,2593.48,0.491,9.82
+9057884,M,4,Carver OAC,1360.11,0.258,5.15
+0078172,M,4,Carver OAC,1694.2,0.321,6.42
+9058544,M,12,Wagner Satellite OAC,1356.01,0.257,5.14
+9058801,M,1,Gaylord White OAC,1778.3,0.337,6.74
+9058802,M,1,Gaylord White OAC,1675.38,0.317,6.35
+9058807,M,1,Gaylord White OAC,10691.47,2.025,40.5
+9033267,M,1,Gaylord White OAC,11009.41,2.085,41.7
+9058847,O,5,Jefferson OAC,1430.82,0.271,5.42
+9059261,M,14,125th St Library,1422.44,0.269,5.39
+9059264,M,16,Central Harlem SC Ctr Beatrice Lewis,1615.2,0.306,6.12
+9059265,M,16,Central Harlem SC Ctr Beatrice Lewis,1568.43,0.297,5.94
+9059266,M,16,Central Harlem SC Ctr Beatrice Lewis,1541.99,0.292,5.84
+9032225,M,14,125th St Library,1583.93,0.3,6.0
+9059266,Q,14,125th St Library,1652.17,0.313,6.26
+9059267,M,16,Central Harlem SC Ctr Beatrice Lewis,1491.08,0.282,5.65
+9059301,M,1,Gaylord White OAC,1562.92,0.296,5.92
+9059302,M,1,Gaylord White OAC,1544.22,0.292,5.85
+9060271,Q,16,Central Harlem SC Ctr Beatrice Lewis,4785.05,0.906,18.13
+9060410,Q,1,Gaylord White OAC,3054.17,0.578,11.57
+9060410,M,1,Gaylord White OAC,3272.27,0.62,12.39
+9060411,Q,1,Gaylord White OAC,3055.97,0.579,11.58
+9060412,Q,1,Gaylord White OAC,2663.4,0.504,10.09
+0071499,Q,1,Gaylord White OAC,2779.98,0.527,10.53
+9060538,Q,1,Gaylord White OAC,2880.01,0.545,10.91
+9060965,M,1,Gaylord White OAC,2087.26,0.395,7.91
+9061270,M,4,Carver OAC,1947.17,0.369,7.38
+9061272,M,4,Carver OAC,2045.76,0.387,7.75
+9061727,Q,1,Gaylord White OAC,7686.69,1.456,29.12
+9061729,M,1,Gaylord White OAC,7532.61,1.427,28.53
+9061732,O,16,Central Harlem SC Ctr Beatrice Lewis,481.79,0.091,1.82
+9061738,Q,16,Central Harlem SC Ctr Beatrice Lewis,1342.69,0.254,5.09
+9061739,Q,16,Central Harlem SC Ctr Beatrice Lewis,1453.71,0.275,5.51
+9061971,Q,16,Central Harlem SC Ctr Beatrice Lewis,4675.92,0.886,17.71
+9061985,M,5,Jefferson OAC,1130.1,0.214,4.28
+9061991,M,5,Jefferson OAC,1627.11,0.308,6.16
+9062018,M,12,Wagner Satellite OAC,729.22,0.138,2.76
+9062020,M,12,Wagner Satellite OAC,1226.02,0.232,4.64
+9062027,M,16,Central Harlem SC Ctr Beatrice Lewis,3965.37,0.751,15.02
+9032216,Q,16,Central Harlem SC Ctr Beatrice Lewis,1918.92,0.363,7.27
+9062990,Q,16,Central Harlem SC Ctr Beatrice Lewis,1940.9,0.368,7.35
+9032200,Q,16,Central Harlem SC Ctr Beatrice Lewis,1406.77,0.266,5.33
+9062988,Q,16,Central Harlem SC Ctr Beatrice Lewis,1432.56,0.271,5.43
+9065041,Q,16,Central Harlem SC Ctr Beatrice Lewis,1906.7,0.361,7.22
+9065049,Q,16,Central Harlem SC Ctr Beatrice Lewis,1396.79,0.265,5.29
+9065060,Q,14,125th St Library,1779.59,0.337,6.74
+9065562,M,14,125th St Library,936.1,0.177,3.55
+9067080,Q,16,Central Harlem SC Ctr Beatrice Lewis,1453.99,0.275,5.51
+9067082,Q,16,Central Harlem SC Ctr Beatrice Lewis,1962.05,0.372,7.43
+9067892,M,12,Wagner Satellite OAC,2086.11,0.395,7.9
+9067893,M,12,Wagner Satellite OAC,2247.52,0.426,8.51
+9067894,M,12,Wagner Satellite OAC,2232.91,0.423,8.46
+8555424,M,12,Wagner Satellite OAC,2567.86,0.486,9.73
+0042196,M,1,Gaylord White OAC,8956.36,1.696,33.93
+0042195,M,1,Gaylord White OAC,8852.1,1.677,33.53
+0096650,M,1,Gaylord White OAC,9212.95,1.745,34.9
+9068108,M,1,Gaylord White OAC,9191.17,1.741,34.82
+9068109,M,14,125th St Library,8547.01,1.619,32.38
+9068110,M,14,125th St Library,8512.45,1.612,32.24
+9068111,M,14,125th St Library,8435.76,1.598,31.95
+9033468,M,14,125th St Library,8308.78,1.574,31.47
+9068114,M,14,125th St Library,7254.99,1.374,27.48
+9068370,M,14,125th St Library,6648.55,1.259,25.18
+9068116,M,14,125th St Library,5448.92,1.032,20.64
+9068117,M,14,125th St Library,5304.73,1.005,20.09
+9068118,M,14,125th St Library,5640.43,1.068,21.37
+9068112,M,14,125th St Library,7973.76,1.51,30.2
+9068113,M,14,125th St Library,8022.8,1.519,30.39
+9068119,M,14,125th St Library,5890.24,1.116,22.31
+9068120,M,14,125th St Library,5859.68,1.11,22.2
+9068121,M,14,125th St Library,5759.77,1.091,21.82
+9068124,M,14,125th St Library,6046.77,1.145,22.9
+9068136,M,14,125th St Library,6110.18,1.157,23.14
+9068137,M,14,125th St Library,6248.95,1.184,23.67
+9068138,M,14,125th St Library,6324.88,1.198,23.96
+9068139,M,14,125th St Library,5964.12,1.13,22.59
+9068140,M,14,125th St Library,5903.36,1.118,22.36
+9068141,M,14,125th St Library,5841.35,1.106,22.13
+9068179,M,14,125th St Library,5987.41,1.134,22.68
+9068183,M,14,125th St Library,6119.51,1.159,23.18
+9068186,M,14,125th St Library,6317.15,1.196,23.93
+9068348,M,14,125th St Library,6455.24,1.223,24.45
+9068369,M,14,125th St Library,6927.54,1.312,26.24
+9068371,M,14,125th St Library,6762.06,1.281,25.61
+9068380,M,14,125th St Library,6722.08,1.273,25.46
+9068381,M,14,125th St Library,7070.63,1.339,26.78
+9068384,U,14,125th St Library,6851.13,1.298,25.95
+9068388,U,14,125th St Library,6913.98,1.309,26.19
+9068384,M,14,125th St Library,6758.08,1.28,25.6
+9068385,M,14,125th St Library,6787.24,1.285,25.71
+9068386,M,14,125th St Library,6813.9,1.291,25.81
+9068387,M,14,125th St Library,6836.91,1.295,25.9
+9068388,M,14,125th St Library,6863.15,1.3,26.0

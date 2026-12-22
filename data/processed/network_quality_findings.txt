@@ -1,0 +1,54 @@
+EAST HARLEM PEDESTRIAN NETWORK — CONNECTIVITY REVIEW
+====================================================
+
+Network summary
+---------------
+Total segments: 2,176
+Total mapped length: 71.4582 miles
+Connected components: 3
+
+Component 1 — Main network
+-------------------------
+Segments: 2,173
+Length: 71.3001 miles
+Status: Largest connected component.
+
+Component 2 — Hell Gate Bridge
+------------------------------
+Segments: 0306127, 0306128
+Street: HELL GATE BRIDGE
+Length: 814.9 feet (0.1543 miles)
+Status: Two CD11 pedestrian-classified segments connected
+internally at node 9049420.
+
+The outer endpoint 0042227 has no other FeatureTyp=0
+feature meeting it in the inspected LION records.
+At the other end, the path continues into CD4 as segment
+0251893 (NonPed=D). That segment meets Shore Boulevard
+geometrically at node 0042279, but the endpoint levels
+differ (U versus M). A traversable connection is unverified.
+
+Decision: Retain CD11 segments provisionally and flag for
+field/accessibility review.
+
+Component 3 — 145th Street Bridge
+---------------------------------
+Segment: 0241629
+Length: 20.2 feet (0.0038 miles)
+
+The segment forms part of a continuous LION sequence:
+0241626 (CD9) -> 0241629 (CD11) -> 0241635 (CD10).
+
+The component is disconnected because the study-area
+selection retains only the CD11 portion.
+
+Decision: Retain as a CD11 boundary segment. Document
+the truncated connections outside the study area.
+
+Limitations
+-----------
+Connectivity is based on LION NodeIDFrom and NodeIDTo.
+It does not independently verify public access, vertical
+separation, crossing safety, or current field conditions.
+A 2D geometric intersection does not establish a usable
+pedestrian connection.

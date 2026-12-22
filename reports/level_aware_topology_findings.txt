@@ -1,0 +1,69 @@
+LEVEL-AWARE PEDESTRIAN NETWORK TOPOLOGY FINDINGS
+East Harlem Cooling Center SDSS
+Analysis date: 2026-12-21
+
+SOURCE
+data/processed/east_harlem_pedestrian_network.gpkg
+Layer: pedestrian_network
+CRS: EPSG:2263
+Primary candidate screen: SegmentTyp = 'U'
+
+METHOD
+A graph was constructed using composite vertices consisting of
+(NodeID, NodeLevel). Each U-type segment was represented as an
+edge between its from and to composite vertices.
+
+This approach prevents endpoints with the same NodeID but
+different vertical-level codes from being automatically joined.
+Segments with different endpoint levels were retained as
+potential vertical transitions.
+
+RESULTS
+Candidate segments: 2,064
+Composite vertices: 1,747
+Connected components: 3
+
+Component 1:
+Segments: 2,061
+Length: 362,723.9 feet
+Length: 68.6977 miles
+
+Component 2:
+Segment: 0241629
+Street: 145 ST BRIDGE PED AND BIKE PATH
+Length: 20.2 feet
+Interpretation: CD11 portion of a cross-district bridge path.
+Continuation beyond the study-area extract requires adjoining
+CD9 and CD10 segments.
+
+Component 3:
+Segments: 0306127, 0306128
+Street: HELL GATE BRIDGE
+Length: 814.9 feet
+Interpretation: Disconnected bridge-path component. Connection
+to the surrounding network and public access require further
+verification.
+
+VERTICAL TRANSITIONS
+There are 44 U-type segments with different from/to level codes.
+They were retained as edges because each segment represents a
+potential transition between its endpoint levels.
+
+Their inclusion does not establish that ramps, stairs, entrances,
+or other physical connections are accessible or publicly usable.
+
+LIMITATIONS
+LION node and level attributes establish candidate topology,
+not verified pedestrian access. Same-level node connections can
+still represent features that cross without physically
+intersecting. Field/access review is needed for bridges,
+overpasses, park paths, and other complex locations.
+
+The candidate network is not yet a verified accessible walking
+network. The 145th Street Bridge and Hell Gate Bridge components
+are retained and documented rather than artificially connected.
+
+OUTPUTS
+reports/level_aware_component_summary.csv
+reports/level_aware_segment_components.csv
+reports/level_aware_topology_findings.txt

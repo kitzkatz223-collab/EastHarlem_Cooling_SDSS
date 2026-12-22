@@ -1,0 +1,29 @@
+facility_id,facility_name,address,phone,facility_type,older_adults_only,accessible_icon_displayed,pet_friendly_icon_displayed,finder_distance_mi,hours,entrance,notes,source,capture_date
+1,Gaylord White OAC,237 East 104 Street,212-828-6055,Indoor Cooling Center,1,1,0,0.16,Closes 4:30 PM,Entrance off 104th St,,NYC Cool Options Finder,2026-12-21
+2,CBN Leonard Covello (ISC) Senior Program OAC,312 East 109 Street,212-423-9665,Indoor Cooling Center,1,0,0,0.20,,,,NYC Cool Options Finder,2026-12-21
+3,Lehman Village Senior Program (Social Club) OAC,1641 Madison Avenue,646-370-5642,Indoor Cooling Center,1,0,0,0.30,,,,NYC Cool Options Finder,2026-12-21
+4,Carver OAC,55 East 102 Street,212-289-2709,Indoor Cooling Center,1,0,0,0.34,,,,NYC Cool Options Finder,2026-12-21
+5,Jefferson OAC,2205 First Avenue,212-828-6104,Indoor Cooling Center,1,1,0,0.39,,,,NYC Cool Options Finder,2026-12-21
+6,Corsi OAC,307 East 116 Street,212-828-6756,Indoor Cooling Center,1,1,0,0.50,,,Program located in the basement,NYC Cool Options Finder,2026-12-21
+7,96th Street Library,112 East 96 Street,212-289-0908,Indoor Cooling Center,0,1,0,0.59,,,,NYC Cool Options Finder,2026-12-21
+8,PSS King Towers OAC,50 Lenox Avenue,646-861-2077,Indoor Cooling Center,1,0,0,0.61,,,,NYC Cool Options Finder,2026-12-21
+9,Canaan Senior Service OAC,1428 5 Avenue,212-876-2638,Indoor Cooling Center,1,0,0,0.65,,,,NYC Cool Options Finder,2026-12-21
+10,Casabe Senior Houses aka East Harlem OAC,150 East 121 Street,212-722-2205,Indoor Cooling Center,1,1,0,0.68,,,,NYC Cool Options Finder,2026-12-21
+11,Stanley Isaacs NSC/Holmes OAC,415 East 93 Street,212-360-7620 x114,Indoor Cooling Center,1,0,0,0.76,,,,NYC Cool Options Finder,2026-12-21
+12,Wagner Satellite OAC,435 East 120 Street,212-987-2980,Indoor Cooling Center,1,0,0,0.78,,,,NYC Cool Options Finder,2026-12-21
+13,Harry Belafonte - 115th Street Library,203 West 115 Street,212-666-9393,Indoor Cooling Center,0,0,0,0.89,,,,NYC Cool Options Finder,2026-12-21
+14,125th St Library,224 East 125 Street,212-534-5050,Indoor Cooling Center,0,1,0,0.89,,,,NYC Cool Options Finder,2026-12-21
+15,Harlem Library,9 West 124 Street,212-348-5620,Indoor Cooling Center,0,0,0,0.96,,,,NYC Cool Options Finder,2026-12-21
+16,Central Harlem SC Ctr Beatrice Lewis,2322 3 Avenue,212-289-9155,Indoor Cooling Center,1,0,0,0.98,,,,NYC Cool Options Finder,2026-12-21
+17,Food Bank For New York City OAC,252 West 116 Street,212-566-7855 x6452,Indoor Cooling Center,1,1,0,0.99,,,,NYC Cool Options Finder,2026-12-21
+18,Petco 86th Lexington NY,1280 Lexington Avenue,212-369-7903,Indoor Cooling Center,0,1,1,1.04,,,,NYC Cool Options Finder,2026-12-21
+19,Bloomingdale Library,150 West 100 Street,212-222-8030,Indoor Cooling Center,0,1,0,1.25,,,,NYC Cool Options Finder,2026-12-21
+20,Frederick Douglass Social Club,868 Amsterdam Avenue,212-749-7015,Indoor Cooling Center,1,0,0,1.30,,,,NYC Cool Options Finder,2026-12-21
+21,ABSW OAC,221 West 107 Street,212-749-8400,Indoor Cooling Center,1,1,0,1.34,,,,NYC Cool Options Finder,2026-12-21
+22,Central Harlem St Nick OAC,210 West 131 Street,646-678-4451,Indoor Cooling Center,1,0,0,1.41,,,,NYC Cool Options Finder,2026-12-21
+23,Central Harlem Kennedy OAC,34 West 134 Street,212-926-4871,Indoor Cooling Center,1,1,0,1.42,,,,NYC Cool Options Finder,2026-12-21
+24,Schomburg Center for Research in Black Culture,515 Malcolm X Boulevard,917-275-6975,Indoor Cooling Center,0,1,0,1.56,,,,NYC Cool Options Finder,2026-12-21
+25,Countee Cullen Library,104 West 136 Street,212-491-2070,Indoor Cooling Center,0,0,0,1.56,,,,NYC Cool Options Finder,2026-12-21
+26,George Bruce Library,518 West 125 Street,212-662-9727,Indoor Cooling Center,0,1,0,1.63,,,,NYC Cool Options Finder,2026-12-21
+27,East Side House Borinquen Court Mitchel OAC,295 East 138 Street,718-665-2168,Indoor Cooling Center,1,1,0,1.59,,,,NYC Cool Options Finder,2026-12-21
+28,Mill Brook OAC,570 East 137 Street,646-214-2450 x2457,Indoor Cooling Center,1,1,0,1.67,,,,NYC Cool Options Finder,2026-12-21
